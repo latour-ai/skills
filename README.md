@@ -1,6 +1,6 @@
 # LaTour AI Skills Library
 
-**60 skills** — practical AI workflows for investment firms created by [LaTour AI](https://www.latourai.com).
+**61 skills** — practical AI workflows for investment firms created by [LaTour AI](https://www.latourai.com).
 
 These skills are reusable instruction files you can copy into ChatGPT, Claude, Gemini, or any AI assistant that supports custom instructions or skill-style workflows.
 
@@ -83,6 +83,7 @@ These skills are reusable instruction files you can copy into ChatGPT, Claude, G
 | [Credit Agreement Covenant Extractor](credit-agreement-covenant-extractor/SKILL.md) | Extract the full covenant package from a credit agreement or indenture into a page-cited abstract — financial covenants, basket capacity, every EBITDA add-back — and flag what's off-market |
 | [IC Question Anticipator](ic-question-anticipator/SKILL.md) | Read a draft IC memo the way the toughest committee member will and generate the twenty hardest questions, each with a suggested answer sourced to the memo and an honest rating of how well it holds up |
 | [Deal Pipeline Tracker Updater](deal-pipeline-tracker-updater/SKILL.md) | Keep the deal pipeline tracker current from email and meeting notes on a schedule — stage changes, dates, and pass decisions proposed for your confirmation, each cited to its source message |
+| [Deal Resurrection](deal-resurrection/SKILL.md) | Find deals worth revisiting by checking why you passed and what changed. Start with a few names, scattered memos, a spreadsheet, or a connected CRM. Type “demo” to try it with fictional deals. |
 
 ### Fund Operations & Compliance
 
