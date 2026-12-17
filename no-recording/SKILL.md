@@ -3,28 +3,22 @@ name: no-recording
 description: >-
   Turn a spoken or typed post-meeting brain dump into a complete record of a
   meeting nobody recorded: meeting notes (Markdown plus a Word copy), a
-  follow-up email draft that is never sent, tasks for what the user owes and
-  waiting-on items for what the other side owes, and an optional CRM activity
-  note. Attendees, titles, firms and the meeting's purpose are pulled from the
-  calendar and email, so the user never types them. Works with Microsoft 365
-  (Outlook mail and calendar) or Google Workspace (Gmail and Google Calendar),
-  any task tool (Microsoft To Do, Planner, Asana, Jira, Todoist, Monday,
-  ClickUp, Notion, or none), and any CRM (Salesforce, HubSpot, Dynamics 365,
-  DealCloud, Affinity, or none), chosen once in a short first-run setup. For
-  corporate and investment professionals who take meetings without a
-  notetaker: in-person visits, client dinners, calls where recording was not
-  appropriate. Trigger on "/no-recording", "just got out of a meeting
-  with...", "debrief my call with...", "write up this meeting", "I just met
-  [name]", "log my meeting with [name]", "set up no-recording", "change my
-  no-recording settings", or a dictated or pasted brain dump that names a
+  follow-up email draft that is never sent, tasks for what the user owes,
+  waiting-on items for what the other side owes, and an optional CRM note.
+  Attendees, titles, firms and the meeting's purpose are pulled from the
+  connected calendar and email. The mail system, task tool and CRM are chosen
+  in a one-time setup. For corporate and investment professionals who take
+  meetings without a notetaker. Trigger on "/no-recording", "just got out of a
+  meeting with...", "debrief my call with...", "log my meeting with [name]", a
+  request to set up or change the skill's settings, or a brain dump naming a
   person or firm from a meeting that just happened. Do NOT use when a
   transcript or recording exists; use the call-transcript-followup skill. Do
   NOT use for investment committee meetings; use the ic-minutes-generator
-  skill. Do NOT use to prepare for a meeting that has not happened yet.
+  skill. Do NOT use to prepare for a future meeting.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # No-Recording Meeting Debrief
@@ -106,7 +100,7 @@ Split attendees into **external** and **internal** using the internal domains. F
 From the brain dump, extract:
 - A summary of 2 to 4 sentences, in the user's framing
 - Decisions or agreements
-- **My action items:** each with a due date
+- **My action items:** each with its due date if one was given
 - **Their action items:** waiting-on items, each with the owner and any date
 - Intros to make: both names plus the reason
 - Open questions, or anything left unresolved
@@ -117,8 +111,9 @@ Resolve relative dates ("Thursday", "next week", "after the quarter closes") aga
 
 Notes files, an email draft and tasks are all easy to edit or delete, so create them in one pass without showing a preview first. Pause and ask a single question only when:
 - two calendar events fit the brain dump equally well;
-- the email draft would go to an address not found in the calendar, email or CRM (in that case, skip the draft and give the email as copy-paste text instead of asking);
 - the settings say to log CRM activity. The CRM is a shared record that colleagues rely on, so show the activity note and the matched account and contacts, and write it only after the user says yes. Everything else is created first, so this question never holds up the rest.
+
+If the email draft would go to an address not found in the calendar, email or CRM, don't ask: skip the draft and give the email as copy-paste text.
 
 Missing due dates, unknown titles and unresolved points are not reasons to pause. Leave them empty or marked, and list them under Open questions.
 

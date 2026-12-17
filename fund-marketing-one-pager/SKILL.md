@@ -1,28 +1,24 @@
 ---
 name: fund-marketing-one-pager
 description: >-
-  Draft a fund marketing one-pager in polished markdown from whatever the
-  user provides: a few sentences, pasted bullets, or a pitch deck, DDQ,
-  investor letter or prior marketing document. The fund's standing facts,
-  house voice, required disclaimer and contact block are recorded once in a
-  short first-run setup, so later drafts and refreshes start from them. For
+  Draft a fund marketing one-pager in polished markdown from whatever the user
+  provides: a few sentences, pasted bullets, or a pitch deck, DDQ, investor
+  letter or prior marketing document. The fund's standing facts, house voice,
+  required disclaimer and contact block are saved in a one-time setup. For
   fund managers, GPs and IR professionals who need a top-of-funnel overview
   for prospective LPs, especially emerging managers without a dedicated IR
-  team. Trigger on "fund one-pager," "fund overview," "marketing doc," "fund
-  summary," "LP marketing materials," "fund pitch summary," "write up our
-  fund," "draft our fund overview," "fund description for LPs," "what do I
-  send prospective LPs," "set up fund-marketing-one-pager," "change my
-  fund-marketing-one-pager settings," or when the user uploads or pastes a
-  pitch deck, DDQ, investor letter, prior marketing document or strategy
-  description and asks to turn it into a fund overview. Do NOT use to check
-  finished marketing material against the SEC Marketing Rule; use the
-  marketing-compliance-prescreen skill. Do NOT use for a quarterly letter to
-  existing investors; use the lp-update-generator skill. Do NOT use to build
-  slides; use the idea-to-slide skill.
+  team. Trigger on "fund one-pager", "fund overview", "LP marketing
+  materials", "write up our fund", "what do I send prospective LPs", a request
+  to set up or change the skill's settings, or when the user shares a deck,
+  DDQ, letter or strategy description and asks to turn it into a fund
+  overview. Do NOT use to check finished marketing material against the SEC
+  Marketing Rule; use the marketing-compliance-prescreen skill. Do NOT use for
+  a quarterly letter to existing investors; use the lp-update-generator skill.
+  Do NOT use to build slides; use the idea-to-slide skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Fund Marketing One-Pager
@@ -101,8 +97,6 @@ On later runs, read the settings and don't re-ask. Setup never blocks a first ru
 ## Output Format
 
 Produce the one-pager in the structure below. Omit sections where no information is available and there is no meaningful placeholder to offer. Tailor the headers and emphasis based on the fund type — a venture fund and a macro hedge fund have different priorities. If setup recorded a required disclaimer, place it below the contact block, word for word.
-
-Length follows the substance: cover what the task needs and leave out filler sections, restated summaries, and boilerplate.
 
 ---
 

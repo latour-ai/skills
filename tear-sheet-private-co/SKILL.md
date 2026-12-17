@@ -1,29 +1,24 @@
 ---
 name: tear-sheet-private-co
 description: >-
-  Generate an investor-grade tear sheet on a venture-backed private company:
-  a structured, sourced markdown brief covering company snapshot, business
-  model, funding history, operating metrics, management, competitive
-  landscape, and investor perspective, with every key claim labeled
-  Confirmed, Reported, Estimated or Rumored. Researches from a connected
-  private-market data source (PitchBook, S&P Capital IQ, Preqin, AlphaSense
-  or similar) where there is one, plus public filings and the open web, plus
-  anything the user attaches. For venture, growth, crossover and private
-  equity investors screening a deal, monitoring a portfolio or preparing for
-  a meeting. Trigger on "tear sheet", "company overview", "company profile",
-  "investor brief", "private company analysis", "pull up a tear sheet on
-  [company]", "research [company] for me", "what do we know about
-  [company]", "give me the rundown on [company]", "diligence [company]", or
-  when the user names a startup or venture-backed company and asks for a
-  summary or overview in an investment context. Do NOT use for a listed
-  company; use the public-company-first-pass skill. Do NOT use to map all
-  the players in a sector; use the market-map-builder skill. Do NOT use for
-  a brief on a person; use the professional-profile-brief or
-  principal-background-brief skill. Do NOT use for simple news lookups.
+  Generate an investor-grade tear sheet on a venture-backed private company: a
+  sourced markdown brief covering company snapshot, business model, funding
+  history, operating metrics, management, competitive landscape, and investor
+  perspective, with every key claim labeled Confirmed, Reported, Estimated or
+  Rumored. Researches from a connected private-market data source where there
+  is one, plus public filings, the open web, and anything the user attaches.
+  For venture, growth, crossover and private equity investors. Trigger on
+  "tear sheet", "company profile", "investor brief", "research [company] for
+  me", "what do we know about [company]", "diligence [company]", or when the
+  user names a startup and asks for an overview in an investment context. Do
+  NOT use for a listed company; use the public-company-first-pass skill. Do
+  NOT use to map all the players in a sector; use the market-map-builder
+  skill. Do NOT use for a brief on a person; use the
+  professional-profile-brief or principal-background-brief skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Private Company Tear Sheet Generator
@@ -59,7 +54,7 @@ On the web, search broadly. A thorough pass usually takes eight to twelve search
 - Company name + "CEO" / "founders" / "leadership"
 - Company name + "competitors" / "market"
 - Company name + "IPO" / "acquisition" / "exit"
-- Company name + recent year (e.g., "2025" or "2026") for fresh coverage
+- Company name + the current year and the prior year, for fresh coverage
 - Industry/sector searches for competitive context
 
 Prioritize these source types (in order of reliability):
@@ -89,8 +84,6 @@ These matter because investors make decisions based on this information:
 - **Prefer recent sources.** Prioritize the last 24 months, but include older sources when they're the best (or only) available data on a topic. Note the date so the reader can judge currency.
 
 ## Output Format
-
-Length follows the substance: cover what the task needs and leave out filler sections, restated summaries, and boilerplate.
 
 Save as a `.md` file named `[company-name]-tear-sheet.md` (lowercase, hyphens).
 

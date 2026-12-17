@@ -2,25 +2,22 @@
 name: weekly-market-recap-writer
 description: >-
   Turn a set of links, notes, and data points the user provides into a
-  client-ready weekly market recap — what happened, why it matters, neutral
+  client-ready weekly market recap: what happened, why it matters, neutral
   tone, every claim sourced, no predictions, no advice. The note's audience,
-  length, standing sections, house voice and required disclaimer are
-  recorded once in a short first-run setup, so every week's note comes out
-  in the same shape. For IR teams, client advisors, wealth managers, and
-  anyone who sends a weekly note. Trigger on phrases like "write the weekly
-  recap," "market recap from these links," "weekly commentary," "client
-  market update," "turn these notes into the Friday note," "weekly wrap,"
-  "set up weekly-market-recap-writer," "change my weekly-market-recap-writer
-  settings," or when the user provides a batch of market links/data and
-  wants a polished recap. Do NOT use for quarterly LP letters — use the
+  length, standing sections, house voice and required disclaimer are saved in
+  a one-time setup. For IR teams, client advisors, wealth managers, and anyone
+  who sends a weekly note. Trigger on "write the weekly recap", "market recap
+  from these links", "weekly commentary", "client market update", "turn these
+  notes into the Friday note", a request to set up or change the skill's
+  settings, or when the user provides a batch of market links or data and
+  wants a polished recap. Do NOT use for quarterly LP letters; use the
   lp-update-generator skill. Do NOT use for a redline of a central bank
-  statement — use the fomc-statement-diff skill. Do NOT use for a curated
-  roundup of links for a newsletter, or when the user wants market analysis
-  researched from scratch — this skill writes from what the user supplies.
+  statement; use the fomc-statement-diff skill. Do NOT use for market analysis
+  researched from scratch; this skill writes from what the user supplies.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Weekly Market Recap Writer
@@ -70,14 +67,12 @@ On later runs, read the settings and don't re-ask; the user can override any of 
    - **Sourced fact** — established by a provided link/document: usable, with attribution
    - **User assertion** — stated in the user's notes without a source: usable only as flagged ("per your notes — no source provided")
    - **Neither** — gaps the user might expect covered (e.g., no rates material in a week the Fed met): listed at the end as gaps, never filled from memory
-3. **Structure the week.** Group into 3–5 themes that organize the materials (e.g., central banks, earnings, a sector story, a notable data release). The materials drive the themes — don't impose a template the inputs can't support.
+3. **Structure the week.** Group into 3–5 themes that organize the materials (e.g., central banks, earnings, a sector story, a notable data release). The materials drive the themes — don't impose a template the inputs can't support. Standing sections from setup always appear; if the week's materials have nothing for one, write "No material provided this week" under it and list it under Gaps.
 4. **Write "what happened" tight and attributed.** Each factual statement traces to a provided source. Market levels and moves appear only if the user's materials contain them, always with the as-of date.
 5. **Write "why it matters" without crossing the line.** Context and mechanism are fine ("higher rates raise discount rates on long-duration assets"); forecasts are not ("we expect rates to fall"). Attribute third-party views as views ("Strategists at [firm] argue..."), never adopt them as the note's own.
 6. **Assemble the note** with the source list, the unsourced-items box, the gaps list and the compliance reminder.
 
 ## Output format
-
-Length follows the substance: cover what the task needs and leave out filler sections, restated summaries, and boilerplate.
 
 ```
 # Weekly Market Recap — Week of [date range]
@@ -109,6 +104,8 @@ forecasts.]
 market commentary typically requires compliance review before distribution —
 route this through your firm's process. This note contains no investment
 advice or recommendations and should stay that way through editing.
+
+[Firm disclaimer from setup, word for word, if one was saved.]
 ```
 
 For internal audience, the compliance reminder shortens to one line and tone may be more direct, but sourcing discipline is identical.

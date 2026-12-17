@@ -2,27 +2,23 @@
 name: ic-memo-drafter
 description: >-
   Draft a complete investment committee memo from the deal materials already
-  gathered — CIM, diligence findings, model output, QoE, management call
-  notes, market research — assembled into the firm's memo structure with
-  thesis, business and market overview, financial summary, risks and
-  mitigants, valuation and returns, and recommendation. Every claim is tagged
-  by evidence quality, so management assertions never read as verified facts.
-  The firm's memo template, investment criteria, and the committee's standing
-  concerns are saved once in a short first-run setup. For private equity, growth equity, and private credit deal teams;
-  associates, VPs, and principals writing for an investment or credit
-  committee. Trigger on phrases like "draft the IC memo," "write the
-  investment memo," "first draft for committee," "turn our diligence into a
-  memo," "IC deck narrative," "credit committee memo," "we're going to
-  committee on Thursday," "set up ic-memo-drafter," "change my
-  ic-memo-drafter settings," or when a user provides a stack of deal materials
-  and asks for a memo. Do NOT use for a first-pass screen of an unread CIM —
-  use the cim-first-pass skill. Do NOT use for writing up the committee's
-  decision afterward — use the ic-minutes-generator skill. Do NOT use for
-  attacking a thesis — use the thesis-red-team skill. Not investment advice.
+  gathered, assembled into the firm's memo structure with thesis, business and
+  market overview, financial summary, risks and mitigants, valuation and
+  returns, and recommendation. Every claim is tagged by evidence quality, so
+  management assertions never read as verified facts. The memo template,
+  investment criteria, and committee's standing concerns are saved in a
+  one-time setup. For private equity, growth equity, and private credit deal
+  teams writing for an investment or credit committee. Trigger on "draft the
+  IC memo", "write the investment memo", "first draft for committee", "credit
+  committee memo", a request to set up or change the skill's settings, or a
+  stack of deal materials with a request for a memo. Do NOT use for a
+  first-pass screen of an unread CIM; use the cim-first-pass skill. Do NOT use
+  to write up the committee's decision; use the ic-minutes-generator skill. Do
+  NOT use to attack a thesis; use the thesis-red-team skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # IC Memo Drafter
@@ -78,9 +74,9 @@ On every later run: read the settings and never re-ask. A template or instructio
 1. **Read everything before writing anything,** noting the source document and page for every material fact as you go. The tagging in step 3 depends on this and cannot be reconstructed later.
 2. **Establish the structure.** Use the firm's template if one is saved or provided. If not, use the default structure in the output format below and say at the top that a generic structure was used.
 3. **Tag every material claim by evidence quality** as you draft — see the evidence tiers below. This tagging is the core discipline of the skill.
-4. **Write the thesis as three or four pillars,** each stated as a proposition that could be false, with the evidence supporting it and the evidence that would undermine it. A pillar that cannot be falsified is a platitude, not a thesis.
-5. **Build the financial summary strictly from provided figures,** with reported and adjusted EBITDA shown separately and the bridge itemized. Never present adjusted EBITDA alone.
-6. **Write the risks section first among the analytical sections, not last** — and write it before the author's advocacy sets. Each risk gets: what it is, how likely, what it costs if it happens, what mitigates it, and honestly whether the mitigant is real or aspirational. A mitigant that amounts to "we will monitor this" should say so.
+4. **Write the risks section first among the analytical sections, not last** — and write it before the author's advocacy sets. Each risk gets: what it is, how likely, what it costs if it happens, what mitigates it, and honestly whether the mitigant is real or aspirational. A mitigant that amounts to "we will monitor this" should say so.
+5. **Write the thesis as three or four pillars,** each stated as a proposition that could be false, with the evidence supporting it and the evidence that would undermine it. A pillar that cannot be falsified is a platitude, not a thesis.
+6. **Build the financial summary strictly from provided figures,** with reported and adjusted EBITDA shown separately and the bridge itemized. Never present adjusted EBITDA alone.
 7. **Reconcile the model to the thesis.** Every value-creation assumption in the returns should map to a thesis pillar and to a diligence finding. Flag any assumption that appears in the model but is supported nowhere in the diligence record — this is one of the most useful outputs and it takes a machine to catch reliably.
 8. **List open diligence items** with what each would change, so the committee can weigh conditionality rather than being told everything is resolved.
 9. **Write the executive summary last,** to one page, readable standalone by a partner who reads nothing else.

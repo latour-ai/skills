@@ -1,27 +1,24 @@
 ---
 name: professional-profile-brief
 description: >-
-  Prepare a busy executive for a meeting, introduction, networking
-  conversation, or professional interaction by quickly explaining who a
-  person is and how to open the conversation well. Works from a name or
-  LinkedIn URL plus public sources, from pasted material (a profile, bio,
-  company page, article, podcast page, meeting notes), and from the calendar
-  invite and prior email threads in Microsoft 365 (Outlook) or Google
-  Workspace (Gmail) when those are connected. Trigger on "brief me on
-  [Name]", "I'm meeting [Name] tomorrow", "prep me for a meeting/intro with
-  this person", "help me understand this person's background", "profile
-  brief", "pre-meeting prep", or when the user drops a name or a LinkedIn URL
-  plus a meeting context. This is for understanding an individual person. Do
-  NOT use for diligence on a fund manager; use the hedge-fund-diligence or
-  principal-background-brief skill. Do NOT use for company research; use the
-  public-company-first-pass or tear-sheet-private-co skill. Do NOT use to
-  prepare a full LP meeting; use the lp-meeting-prep-brief skill. It is not a
-  sales-automation, scraping, or bulk-prospecting tool and does not draft
-  outreach by default.
+  Prepare a busy executive for a meeting, introduction, or networking
+  conversation by quickly explaining who a person is and how to open the
+  conversation well. Works from a name or LinkedIn URL plus public sources,
+  from pasted material (a profile, bio, company page, article, meeting notes),
+  and from the calendar invite and prior email threads when a mailbox is
+  connected. Trigger on "brief me on [Name]", "I'm meeting [Name] tomorrow",
+  "prep me for a meeting with this person", "profile brief", "pre-meeting
+  prep", or when the user drops a name or a LinkedIn URL plus a meeting
+  context. Do NOT use for diligence on a fund manager; use the
+  hedge-fund-diligence or principal-background-brief skill. Do NOT use for
+  company research; use the public-company-first-pass or tear-sheet-private-co
+  skill. Do NOT use to prepare a full LP meeting; use the
+  lp-meeting-prep-brief skill. Not a scraping or bulk-prospecting tool, and it
+  does not draft outreach by default.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Professional Profile Brief
@@ -72,9 +69,7 @@ These protect the user's reputation and the subject's privacy. A brief that cros
 
 ## Output
 
-Keep the final brief to **500 words maximum** unless the user explicitly asks for more depth. Use a neutral, executive-assistant voice: concise, specific, free of filler, no hype. Do not include an outreach draft unless the user explicitly asks for one.
-
-Length follows the substance: cover what the task needs and leave out filler sections, restated summaries, and boilerplate.
+Aim for one page (roughly 500 to 700 words) unless the user asks for more depth; keep thin sections to a single line instead of padding them. Use a neutral, executive-assistant voice: concise, specific, free of filler, no hype. Do not include an outreach draft unless the user explicitly asks for one.
 
 Use this section structure:
 

@@ -2,32 +2,23 @@
 name: marketing-compliance-prescreen
 description: >-
   Pre-screen fund marketing material against common SEC Marketing Rule
-  pitfall categories — gross performance without net, cherry-picked track
-  records, hypothetical/backtested performance without required context,
-  testimonials and endorsements, unsubstantiated claims like "best-in-class",
-  and missing disclosures — producing severity-ranked flags with the exact
-  quoted language and what a compliance officer would likely require. The
-  firm's registration status, usual audience, standard disclosure legends and
-  house compliance rules are recorded once in a short first-run setup. For
-  IR, marketing and fundraising teams at investment advisers and fund
-  managers, and the compliance officers who review their drafts. Trigger on
-  "pre-screen this deck for compliance", "check this pitch deck against the
-  Marketing Rule", "compliance review of this one-pager", "anything in here
-  compliance will flag?", "scrub this marketing material", "is this LP letter
-  compliant", "set up marketing-compliance-prescreen", "change my
-  marketing-compliance-prescreen settings", or when a user shares fund
-  marketing material (pitch deck, one-pager, website copy, DDQ marketing
-  sections, LP letter excerpts) and asks about compliance risk. This is a
-  pre-screen to save compliance time: not legal advice, and not a substitute
-  for review by the firm's compliance officer or counsel. Do NOT use for
-  creating marketing material — use the fund-marketing-one-pager skill. Do
-  NOT use for drafting DDQ answers — use the ddq-response-drafter skill. Do
-  NOT use to check fund documents against each other — use the
-  fund-doc-consistency-checker skill.
+  pitfalls (gross performance without net, cherry-picked track records,
+  hypothetical or backtested performance without context, testimonials and
+  endorsements, unsubstantiated claims, missing disclosures), producing
+  severity-ranked flags with the exact quoted language. The firm's
+  registration status, audience, disclosure legends and house rules are saved
+  in a one-time setup. For IR, marketing and fundraising teams at advisers and
+  fund managers, and the compliance officers who review their drafts. Trigger
+  on "pre-screen this deck for compliance", "check this against the Marketing
+  Rule", "anything in here compliance will flag?", a request to set up or
+  change the skill's settings, or marketing material shared with a compliance
+  question. A pre-screen, not legal advice. Do NOT use to create marketing
+  material; use the fund-marketing-one-pager skill. Do NOT use to check fund
+  documents against each other; use the fund-doc-consistency-checker skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Marketing Compliance Pre-Screen
@@ -75,7 +66,7 @@ On later runs, read the settings and don't re-ask; the user can override any of 
 
 1. **Read the full document first**, including footnotes and disclosure pages — many apparent violations are cured by a disclosure elsewhere, and the screen must check before flagging.
 2. **Sweep for the six pitfall categories:**
-   - **Gross-without-net performance.** Any gross return shown without net presented with at least equal prominence and computed over the same period. Includes the sneaky variants: gross IRR in the summary table with net buried in an appendix; deal-level gross returns; "illustrative" returns that are really performance.
+   - **Gross-without-net performance.** Any gross return shown without net presented with at least equal prominence and computed over the same period. Includes the sneaky variants: gross IRR in the summary table with net buried in an appendix; deal-level or extracted gross returns shown without the total portfolio's gross and net performance at equal prominence (SEC staff guidance from March 2025 permits gross-only extracts when that condition is met; flag it for the reviewer to confirm); "illustrative" returns that are really performance.
    - **Cherry-picked track record.** Selected deals, funds, or periods without the context the rule requires — case studies showing only winners, "representative investments" that aren't representative, excluded predecessor funds, performance periods that conveniently start after a drawdown.
    - **Hypothetical/backtested performance without required context.** Backtests, model portfolios, projections, targets ("targeting 20% net IRR" is hypothetical performance), and pro-forma blends — all require audience-appropriateness policies, and the criteria/assumptions/risks behind them.
    - **Testimonials and endorsements.** Client quotes, LP praise, placement-agent statements, influencer or media endorsements — these trigger disclosure requirements (compensated or not, conflicts) and, where compensated, written-agreement and disqualification provisions.
@@ -122,9 +113,10 @@ quotes, policy coverage for hypothetical performance, audience controls.
 ## Clean Categories
 Pitfall categories swept with no findings — listed so the reviewer knows the
 scan was complete, not selective.
-```
 
-The not-legal-advice disclaimer is repeated at the close of the screen, not only in the header.
+---
+**Pre-screen only. Not legal advice; absence of flags is not a compliance determination.**
+```
 
 ## High-frequency flag patterns (the screen's cheat sheet)
 

@@ -6,7 +6,7 @@ Why this exists:
   YouTube transcript extraction fails for two very different reasons, and the
   calling model needs to tell them apart:
     (1) NETWORK-BLOCKED  — the execution environment firewalls youtube.com
-        (e.g. the Claude.ai sandbox returns x-deny-reason: host_not_allowed).
+        (e.g. a hosted code sandbox returns x-deny-reason: host_not_allowed).
         No script can fix this. The model must fall back to web search for a
         publisher/show-notes transcript, or ask the user to paste one.
     (2) YOUTUBE-SIDE      — 403/IP throttling, age-gating, or no captions at all.
@@ -160,7 +160,7 @@ def fetch_via_ytdlp(video_id: str, languages):
         "skip_download": True,
         "writesubtitles": True,
         "writeautomaticsub": True,
-        "subtitarglangs": languages,
+        "subtitleslangs": languages,
         "quiet": True,
         "no_warnings": True,
     }

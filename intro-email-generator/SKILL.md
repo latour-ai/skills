@@ -1,19 +1,16 @@
 ---
 name: intro-email-generator
 description: >-
-  Write a warm introduction email connecting two people and save it as a
-  draft in the user's mail system: Microsoft 365 (Outlook) or Google
-  Workspace (Gmail), or as copy-paste text when no mailbox is connected.
-  Researches both parties from public sources, then formats a structured
-  introduction with each person's name, title, company link, one-sentence
-  company description, and confirmed profile links. The user's sign-off,
-  closing line and mail system are set once in a short first-run setup. For
-  business development, investor relations, fundraising and any professional
-  who makes introductions often. Trigger on "intro email for X and Y",
-  "connect these two people", "make an intro between", "draft an intro
-  email", "write an email introduction", "set up intro-email-generator",
-  "change my intro-email-generator settings", or when the user pastes two
-  LinkedIn URLs or two names with firms, even without further instruction.
+  Write a warm introduction email connecting two people and save it as a draft
+  in the user's connected mailbox, or return it as copy-paste text when none
+  is connected. Researches both parties from public sources, then formats a
+  structured introduction with each person's name, title, company link,
+  one-sentence company description, and confirmed profile links. The user's
+  sign-off, closing line and mail system are saved in a one-time setup. For
+  BD, IR, fundraising and anyone who makes introductions often. Trigger on
+  "intro email for X and Y", "connect these two people", "make an intro
+  between", "draft an intro email", a request to set up or change the skill's
+  settings, or when the user pastes two LinkedIn URLs or two names with firms.
   Do NOT use to find who at the firm can make an introduction; use the
   network-referral-path-mapper skill. Do NOT use for a briefing on one person
   before a meeting; use the professional-profile-brief skill. The email is
@@ -21,7 +18,7 @@ description: >-
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Intro Email Generator

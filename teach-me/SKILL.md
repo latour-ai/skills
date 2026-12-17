@@ -2,24 +2,22 @@
 name: teach-me
 description: >-
   General-purpose learning coach that teaches a smart, busy professional a new
-  concept quickly and practically. For knowledge workers in any profession who
-  need to understand a company, industry, technology, tool, business model,
-  workflow, market trend, professional concept, or AI/productivity technique
-  well enough to use it in a real conversation, memo, analysis, or decision.
-  Trigger on "teach me X", "help me understand X", "explain how X works",
-  "what is X and why does it matter", "get me up to speed on X", "break down X
-  for me", "I have a meeting about X and need to sound smart", "how does
-  [company] make money", "what's the deal with [industry/trend]", or when the
-  user just names a topic and says they want to learn it. This is one-on-one
-  self-learning that produces direct, structured lessons. Do NOT use for
-  curriculum design for others, training-program design, or manager-coaching
-  plans. Do NOT use to summarize material the user supplies for a meeting or
-  decision; use the executive-briefing skill. Do NOT use for an investment
-  first look at a public company; use the public-company-first-pass skill.
+  concept quickly and practically. For knowledge workers who need to
+  understand a company, industry, technology, tool, business model, workflow,
+  market trend, professional concept, or AI technique well enough to use it in
+  a real conversation, memo, analysis, or decision. Trigger on "teach me X",
+  "help me understand X", "explain how X works", "what is X and why does it
+  matter", "get me up to speed on X", "I have a meeting about X and need to
+  sound smart", or when the user names a topic and says they want to learn it.
+  Produces direct, structured one-on-one lessons. Do NOT use for curriculum or
+  training-program design for others. Do NOT use to summarize material the
+  user supplies for a meeting or decision; use the executive-briefing skill.
+  Do NOT use for an investment first look at a public company; use the
+  public-company-first-pass skill.
 license: MIT
 metadata:
   author: latourai
-  version: '1.1'
+  version: '1.2'
 ---
 
 # Teach Me
@@ -113,7 +111,7 @@ What to remember.
 
 When the topic is specifically a **company**, an **industry**, or a **technology**, use the tailored structure in [references/structures.md](references/structures.md) instead of the default. Read that file when you've identified the topic falls into one of those three buckets.
 
-When the user requests a **non-lesson format** (cheat sheet, quiz, comparison, etc.), use the matching template in [references/structures.md](references/structures.md).
+When the user requests a **non-lesson format** (cheat sheet, quiz, comparison, etc.), use the matching template in [references/structures.md](references/structures.md). For a format with no template there (practice exercise, framework), build a short structure in the same style.
 
 ### The "Common Mistakes" section
 

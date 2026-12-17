@@ -2,28 +2,23 @@
 name: conference-prep-planner
 description: >-
   Turn a conference attendee or speaker list plus the user's goals into a
-  working conference plan: a tiered, prioritized target list with why-them
-  one-liners, pre-conference outreach drafts, per-day scheduling logic,
-  talking points per target, and a post-conference follow-up tracker.
-  Outreach is returned as text or saved as drafts in Microsoft 365 (Outlook)
-  or Google Workspace (Gmail), never sent. The firm one-liner, sign-off,
-  outreach rules and default meeting capacity are saved in a short first-run
-  setup. Built for BD, IR, and fundraising professionals attending industry
-  events (SuperReturn, Milken, SALT, iConnections, sector conferences).
-  Trigger on "prep me for [conference]", "here's the attendee list for
-  [event]", "who should I meet at [conference]", "build my conference target
-  list", "conference game plan", "outreach for [event]", "I'm going to
-  [conference] next month", "set up conference-prep-planner", "change my
-  conference-prep-planner settings", or when a user shares a
-  speaker/attendee/exhibitor list and a goal. Do NOT use to screen a deal
-  conference's delegate list against investment themes and the CRM; use the
-  conference-attendee-screen skill. Do NOT use for deep prep on one specific
-  person; use the professional-profile-brief skill. Do NOT use for prepping a
+  working conference plan: a tiered target list with why-them one-liners,
+  pre-conference outreach drafts (text or saved email drafts, never sent),
+  per-day scheduling logic, talking points per target, and a post-conference
+  follow-up tracker. The firm one-liner, sign-off, outreach rules and meeting
+  capacity are saved in a one-time setup. For BD, IR, and fundraising
+  professionals attending industry events. Trigger on "prep me for
+  [conference]", "here's the attendee list for [event]", "build my conference
+  target list", a request to set up or change the skill's settings, or when a
+  user shares a speaker, attendee or exhibitor list and a goal. Do NOT use to
+  screen a deal conference's delegate list against investment themes and the
+  CRM; use the conference-attendee-screen skill. Do NOT use for deep prep on
+  one person; use the professional-profile-brief skill. Do NOT use to prep a
   single LP meeting; use the lp-meeting-prep-brief skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Conference Prep Planner

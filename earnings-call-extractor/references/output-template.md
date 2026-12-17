@@ -37,7 +37,7 @@ Focus areas (pick what's most material for this particular call):
 
 **Example bullet format:**
 
-> - Revenue of $14.2B, up 8% YoY (vs. consensus ~$14.0B), driven by Cloud segment growth of 22% YoY while Enterprise Services declined 3% YoY.
+> - Revenue of $14.2B, up 8% YoY, driven by Cloud segment growth of 22% YoY while Enterprise Services declined 3% YoY.
 
 ---
 
@@ -182,7 +182,7 @@ Include a brief explanation after the rating (e.g., "Direct — provided specifi
 
 ## 7. Q&A Theme Summary
 
-Synthesize 5–8 themes from the Q&A section. These aren't just topic labels — explain what investors were collectively trying to understand and what the answers revealed.
+Synthesize up to 8 themes from the Q&A section (fewer when the Q&A is short). These aren't just topic labels — explain what investors were collectively trying to understand and what the answers revealed.
 
 Common theme categories (use whichever are relevant):
 

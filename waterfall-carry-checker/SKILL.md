@@ -1,26 +1,24 @@
 ---
 name: waterfall-carry-checker
 description: >-
-  Independently recompute a fund's distribution waterfall and carried
-  interest from raw cash flows and the LPA terms, then reconcile the result
-  against the administrator's or internal model's calculation line by line —
-  preferred return accrual, GP catch-up, tiered splits, European vs.
-  deal-by-deal, and the current clawback position. For fund CFOs,
-  controllers, fund accountants, and finance teams at private equity, private
-  credit, real assets, and venture funds. Trigger on phrases like "check the
-  waterfall," "recompute the carry," "does the admin's distribution
-  calculation tie," "verify the preferred return," "what's our clawback
-  position," "model the waterfall from the LPA," "review this distribution
-  before it goes out," or when a user uploads fund cash flows, an LPA
+  Independently recompute a fund's distribution waterfall and carried interest
+  from raw cash flows and the LPA terms, then reconcile the result against the
+  administrator's or internal model's calculation line by line: preferred
+  return accrual, GP catch-up, tiered splits, European versus deal-by-deal,
+  and the current clawback position. For fund CFOs, controllers, fund
+  accountants, and finance teams at private equity, private credit, real
+  assets, and venture funds. Trigger on "check the waterfall", "recompute the
+  carry", "does the admin's distribution calculation tie", "verify the
+  preferred return", "what's our clawback position", "review this distribution
+  before it goes out", or when a user uploads fund cash flows, an LPA
   distribution section, or an administrator's waterfall schedule. Do NOT use
-  for drafting the LP-facing distribution notice — that is an IR deliverable.
-  Do NOT use for extracting side letter economics — use the
-  side-letter-term-extractor skill. This is an independent check, not the
-  fund's official calculation, and not tax or legal advice.
+  to draft the LP-facing distribution notice. Do NOT use to extract side
+  letter economics; use the side-letter-term-extractor skill. An independent
+  check, not the fund's official calculation, and not tax or legal advice.
 license: MIT
 metadata:
   author: latourai
-  version: '1.1'
+  version: '1.2'
 ---
 
 # Waterfall Carry Checker
@@ -51,7 +49,7 @@ All three can be attached, pasted, or pulled from connected file storage (ShareP
 
 ## How it works
 
-1. **Restate the waterfall in mechanical terms before computing anything.** Read the LPA provisions and write out the tier structure as an explicit sequence of steps: return of capital (of what — contributions for the investment only, or all contributions including fees and expenses?), preferred return, GP catch-up, residual split. Get the user's confirmation on any ambiguity **before** running numbers. Most waterfall disputes are definitional, not arithmetic.
+1. **Restate the waterfall in mechanical terms before computing anything.** Read the LPA provisions and write out the tier structure as an explicit sequence of steps: return of capital (of what — contributions for the investment only, or all contributions including fees and expenses?), preferred return, GP catch-up, residual split. If an ambiguity would change the tier structure itself (for example European vs. deal-by-deal, or what counts as returned capital), ask once before running numbers; for everything else apply the reading that best fits the LPA text, state it, and quantify the alternative. Most waterfall disputes are definitional, not arithmetic.
 2. **Fix the convention questions explicitly.** Compounding frequency, simple vs. compounded pref, day count, whether pref accrues on unreturned capital or on all contributions, whether fees and expenses earn pref, catch-up percentage and what it catches up on, European (whole-fund) vs. deal-by-deal, and the treatment of recycled capital. List each convention and cite the LPA section that establishes it. Where the LPA is silent, say so and state the convention you applied.
 3. **Build the pref accrual schedule** from the cash flow history, by investor, period by period, from first close to the distribution date. Show the running balance.
 4. **Run the distribution through the tiers,** allocating the distributed amount step by step and showing the balance remaining after each tier.

@@ -2,33 +2,28 @@
 name: ic-question-anticipator
 description: >-
   Read a draft IC memo and model summary the way the toughest committee member
-  will, and generate the twenty hardest questions the committee is likely to
-  ask — sourced from the memo's weakest evidentiary points, standard IC
-  pressure areas like customer concentration, management depth, and multiple
-  justification, and the firm's own past IC minutes where provided. Each
-  question comes with a suggested answer citing the specific memo section or
-  diligence source that supports it, an honesty rating (solid, partial, cannot
-  answer yet), and a ranked list of the questions the team genuinely cannot
-  answer with the work that would close each gap before the meeting. For
-  private equity and growth deal teams preparing for investment committee.
-  Trigger on phrases like "prep me for IC," "what will the committee ask,"
-  "red-team this memo before IC," "hardest questions on this deal,"
-  "pre-mortem the IC meeting," "anticipate IC pushback," or when a user
-  uploads a draft IC memo and asks how it will hold up. Do NOT use for
-  drafting the memo itself — use the ic-memo-drafter skill. Do NOT use for
-  attacking the investment thesis from first principles — use the
-  thesis-red-team skill. Do NOT use for recording what the committee actually
-  said — use the ic-minutes-generator skill. Deal materials are confidential;
-  assume a firm-approved AI environment.
+  will, and generate up to twenty of the hardest questions the committee is
+  likely to ask, drawn from the memo's weakest evidence, standard IC pressure
+  areas, and the firm's past IC minutes where provided. Each question comes
+  with a suggested answer citing the memo section or diligence source behind
+  it and an honesty rating (solid, partial, cannot answer yet), plus a ranked
+  list of the questions the team cannot yet answer and the work that would
+  close each gap. For private equity and growth deal teams preparing for
+  investment committee. Trigger on "prep me for IC", "what will the committee
+  ask", "red-team this memo before IC", or when a user uploads a draft IC memo
+  and asks how it will hold up. Do NOT use to draft the memo; use the
+  ic-memo-drafter skill. Do NOT use to attack the thesis from first
+  principles; use the thesis-red-team skill. Do NOT use to record what the
+  committee said; use the ic-minutes-generator skill.
 license: MIT
 metadata:
   author: latourai
-  version: '1.1'
+  version: '1.2'
 ---
 
 # IC Question Anticipator
 
-You know roughly what the committee will push on, and "roughly" is how deals get sent back for two more weeks of work. This reads your draft memo and model the way your most skeptical committee member does — hunting for the assertion with the thinnest support, the number that appears twice with different values, the risk mentioned once and never priced — and hands you the twenty hardest questions with sourced answers before the meeting instead of the morning after. The most valuable output is the shortest: the list of questions you cannot yet answer, ranked by damage, with the work that would close each gap.
+You know roughly what the committee will push on, and "roughly" is how deals get sent back for two more weeks of work. This reads your draft memo and model the way your most skeptical committee member does — hunting for the assertion with the thinnest support, the number that appears twice with different values, the risk mentioned once and never priced — and hands you up to twenty of the hardest questions with sourced answers before the meeting instead of the morning after. The most valuable output is the shortest: the list of questions you cannot yet answer, ranked by damage, with the work that would close each gap.
 
 ## Why this skill exists
 
@@ -80,15 +75,15 @@ IC date: [ ] | Memo version: [ ] | Past IC materials: [used / not provided]
 Where the memo is strong, where it is exposed, and the two or three question
 lines most likely to dominate the meeting.
 
-## The twenty questions
-### Q[#] — [pressure area] — [archetype]
+## The questions (up to twenty, hardest first)
+### Q[#] — [topic] — [archetype]
 **As the committee will ask it:** "[question in committee voice]"
 **Suggested answer:** [ ] — cites [memo §, model output, or diligence source]
 **Honesty rating:** [solid / partial / cannot answer yet]
 **If partial — the hole a follow-up finds:** [ ]
 
 ## Question summary
-| # | Question (short) | Pressure area | Rating | Source of answer |
+| # | Question (short) | Archetype | Rating | Source of answer |
 |---|---|---|---|---|
 
 ## Cannot answer yet — ranked by damage

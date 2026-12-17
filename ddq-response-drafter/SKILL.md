@@ -4,30 +4,21 @@ description: >-
   Draft responses to an incoming LP due diligence questionnaire or consultant
   RFP by matching each question to the firm's approved answer library,
   adapting approved language to the asker's wording and format without
-  changing any facts, carrying the source and approval date beside every
-  answer, and flagging questions with no acceptable match as NEEDS DRAFTING
-  rather than improvising. Separately routes every performance, regulatory,
-  and policy answer for compliance review. Where the library and the firm's
-  governing documents live (SharePoint / OneDrive, Google Drive, Box,
-  Dropbox, a local folder, or an export attached each run), the staleness
-  window and the house conventions are set once in a short first-run setup.
-  For IR, fundraising, COO, and
-  compliance teams at private equity, private credit, hedge fund, real
-  assets, and venture managers. Trigger on phrases like "draft the DDQ,"
-  "answer this questionnaire," "RFP from [consultant]," "fill out this DDQ,"
-  "we got an ILPA DDQ," "respond to these LP questions," "match this to our
-  answer library," "set up ddq-response-drafter," "change my
-  ddq-response-drafter settings," or when a user uploads a due diligence
-  questionnaire, RFP, or investor question list. Do NOT use for scanning someone else's completed
-  DDQ for red flags — use the ddq-red-flag-scanner skill. Do NOT use for
-  drafting a fund one-pager — use the fund-marketing-one-pager skill. Do NOT
-  use for auditing or deduplicating the answer library itself — use the
-  ddq-answer-library-curator skill. Never
-  invents facts; drafted answers require human and compliance review.
+  changing facts, carrying the source and approval date beside every answer,
+  and flagging questions with no acceptable match rather than improvising.
+  Routes performance, regulatory, and policy answers for compliance review.
+  Library location and house conventions are saved in a one-time setup. For
+  IR, fundraising, COO, and compliance teams at fund managers. Trigger on
+  "draft the DDQ", "answer this questionnaire", "RFP from [consultant]",
+  "respond to these LP questions", a request to set up or change the skill's
+  settings, or when a user uploads a DDQ, RFP, or investor question list. Do
+  NOT use to scan someone else's completed DDQ for red flags; use the
+  ddq-red-flag-scanner skill. Do NOT use to audit or dedupe the library
+  itself; use the ddq-answer-library-curator skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # DDQ Response Drafter

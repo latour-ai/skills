@@ -2,26 +2,23 @@
 name: ic-minutes-generator
 description: >-
   Turn an investment committee meeting transcript or detailed notes into
-  formal IC minutes — attendees, agenda items, balanced per-item discussion
+  formal IC minutes: attendees, agenda items, balanced per-item discussion
   summaries including dissent and risks raised, decisions with vote outcomes,
-  action items with owners, and documents referenced. The committee roster,
-  voting rules, and the firm's minutes format are saved once in a short
-  first-run setup. Built for fund operations, compliance, and CCO teams that
-  need a defensible written record. Trigger on "draft IC minutes", "turn this
-  transcript into minutes", "minutes for the investment committee meeting",
-  "formalize these IC notes", "document the committee's decision", "write up
-  Tuesday's IC", "set up ic-minutes-generator", "change my
-  ic-minutes-generator settings", or when a user provides an IC, valuation
-  committee, or credit committee transcript and needs the formal record.
-  Accuracy over polish — flags inaudible or ambiguous passages rather than
-  guessing. Do NOT use for client/prospect call recaps and follow-up emails —
-  use the call-transcript-followup skill. Do NOT use for a meeting with no
-  transcript that is not a committee meeting — use the no-recording skill. Do
-  NOT use for summarizing portfolio company board packs.
+  action items with owners, and documents referenced. Flags inaudible or
+  ambiguous passages rather than guessing. The committee roster, voting rules,
+  and minutes format are saved in a one-time setup. For fund operations,
+  compliance, and CCO teams that need a defensible written record. Trigger on
+  "draft IC minutes", "turn this transcript into minutes", "document the
+  committee's decision", a request to set up or change the skill's settings,
+  or when a user provides an IC, valuation committee, or credit committee
+  transcript. Do NOT use for client or prospect call recaps; use the
+  call-transcript-followup skill. Do NOT use for a portfolio company board
+  meeting; use the board-minutes-drafter skill. Do NOT use for a non-committee
+  meeting with no transcript; use the no-recording skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # IC Minutes Generator
@@ -148,4 +145,4 @@ The recurring judgment call in minutes is granularity. Working rules:
 
 ## Works well with
 
-The diligence materials behind an IC decision often come from **cim-first-pass** or **hedge-fund-diligence** outputs; the assigned action items can flow into your task tool of choice via **call-transcript-followup** conventions.
+Use **board-minutes-drafter** instead for a portfolio company's board meeting, where the record is short-form and built from the board deck. The diligence materials behind an IC decision often come from **cim-first-pass** or **hedge-fund-diligence** outputs; the assigned action items can flow into your task tool of choice via **call-transcript-followup** conventions.

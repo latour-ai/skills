@@ -2,33 +2,23 @@
 name: sop-documenter
 description: >-
   Turn a narrated walkthrough (a screen-recording transcript, a talked-through
-  process, or rough notes from watching someone do the job) into a formal SOP
-  a new hire could follow: purpose, scope, frequency, and owner; numbered
-  steps stating the system, the action, and the expected result, with
-  screenshot capture points noted; every control point, approval, and
-  four-eyes check marked; exception handling for when the standard path
-  fails; tribal-knowledge callouts; and a closing list of ambiguities to
-  resolve with the process owner before the SOP is finalized. Also maintains
-  existing SOPs as processes change and flags ones untouched for over a year.
-  The walkthrough can be pasted, attached, or pulled from a connected meeting
-  or recording tool or file storage; the firm's SOP template, systems list
-  and SOP library location are saved once in a short first-run setup. For
-  operations, finance, and compliance teams at investment firms and other
-  companies, and anyone whose critical process lives in two people's heads.
-  Trigger on "write an SOP", "document this process", "turn this walkthrough
-  into procedures", "we need this for the ops manual", "ODD asked for our
-  procedures", "what happens if [person] is out", "set up sop-documenter",
-  "change my sop-documenter settings", or when a user pastes a narrated
-  process transcript and asks for documentation. Do NOT use for assembling
-  regulatory exam materials; use the regulatory-exam-binder skill. Do NOT use
-  for mapping workflows to find automation opportunities; use the
-  ai-workflow-audit skill. Do NOT use for general meeting notes; use the
-  call-transcript-followup skill. Never invents steps or controls the
-  walkthrough did not describe.
+  process, or rough notes) into a formal SOP a new hire could follow: purpose,
+  scope, frequency, and owner; numbered steps stating the system, the action,
+  and the expected result; every control point and approval marked; exception
+  handling; and a closing list of ambiguities to resolve with the process
+  owner. The SOP template, systems list and library location are saved in a
+  one-time setup. For operations, finance, and compliance teams. Trigger on
+  "write an SOP", "document this process", "turn this walkthrough into
+  procedures", "ODD asked for our procedures", a request to set up or change
+  the skill's settings, or a narrated process transcript. Do NOT use to
+  assemble regulatory exam materials; use the regulatory-exam-binder skill. Do
+  NOT use to find automation opportunities; use the ai-workflow-audit skill.
+  Do NOT use for general meeting notes; use the call-transcript-followup
+  skill.
 license: MIT
 metadata:
   author: latourai
-  version: '1.0'
+  version: '1.1'
 ---
 
 # SOP Documenter
@@ -129,6 +119,12 @@ In scope: [ ] | Out of scope: [ ]
 | Situation | Contact | Backup |
 |---|---|---|
 [Placeholder — fill from firm directory.]
+
+## Changes from the prior version
+[Only when a prior SOP was provided: steps added, removed or reordered; controls carried in the prior SOP but not observed in the walkthrough.]
+
+## SOPs past their review date
+[Only when an SOP library or inventory was available: name, last reviewed, review-by date.]
 
 ## Open questions for the process owner
 1. [specific, answerable question]

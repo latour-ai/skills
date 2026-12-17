@@ -4,25 +4,22 @@ description: >-
   Draft a quarterly LP update letter from raw fund inputs: performance
   figures, portfolio company notes, cash flow activity and the GP's market
   view, in whatever form they arrive. The fund's name, house voice, usual
-  sections, signature block and required disclaimer are recorded once in a
-  short first-run setup, so each quarter starts from the same letter shape.
-  For GPs, fund managers and IR teams at private equity, venture, private
-  credit and hedge fund managers. Trigger on "draft my LP update,"
-  "quarterly investor letter," "write our Q[X] update," "LP communication,"
-  "investor update," "write to our LPs," "quarterly letter to investors,"
-  "set up lp-update-generator," "change my lp-update-generator settings," or
+  sections, signature block and required disclaimer are saved in a one-time
+  setup. For GPs, fund managers and IR teams. Trigger on "draft my LP update",
+  "quarterly investor letter", "write our Q[X] update", "investor update",
+  "write to our LPs", a request to set up or change the skill's settings, or
   when the user provides fund performance data, portfolio updates or market
-  commentary and asks to turn them into an investor communication. Do NOT
-  use to turn attribution output into performance commentary; use the
+  commentary to turn into an investor communication. Do NOT use to turn
+  attribution output into performance commentary; use the
   performance-attribution-narrator skill. Do NOT use to synthesize other
   managers' letters; use the quarterly-letter-synthesizer skill. Do NOT use
   for a weekly market note; use the weekly-market-recap-writer skill. Do NOT
-  use for a marketing overview aimed at prospective LPs; use the
+  use for a marketing overview for prospective LPs; use the
   fund-marketing-one-pager skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # LP Update Generator

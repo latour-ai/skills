@@ -2,26 +2,24 @@
 name: principal-background-brief
 description: >-
   Compile a sourced background brief on a fund's key principals from the
-  public record — Form ADV disclosures, FINRA BrokerCheck and IAPD items,
-  litigation and press coverage, a reconstructed employment timeline
-  compared line by line against the official bio, and departure
-  circumstances from prior firms where the record supports them. Separates
-  verified facts (with sources) from unresolved questions, and feeds the
-  follow-ups into reference calls. For allocators, fund-of-funds and OCIO
-  diligence teams, endowments, foundations, and family offices building
-  the ODD file at initial diligence or on a key-person change. Trigger on
-  phrases like "background check on [principal]," "run the principals,"
-  "check the bios against the record," "any regulatory history on this
-  manager," "BrokerCheck and ADV review," or when a user attaches official
-  bios or a DDQ personnel section. Do NOT use for a general pre-meeting
-  brief on a person — use the professional-profile-brief skill. Do NOT use
-  for scanning a full DDQ for red flags — use the ddq-red-flag-scanner
-  skill. Never speculates about non-public conduct; anything unconfirmable
-  is marked as such.
+  public record: Form ADV disclosures, FINRA BrokerCheck and IAPD items,
+  litigation and press coverage, an employment timeline compared line by line
+  against the official bio, and departure circumstances from prior firms where
+  the record supports them. Separates verified facts (with sources) from
+  unresolved questions and turns the gaps into follow-ups for reference calls.
+  For allocators, fund-of-funds and OCIO diligence teams, and family offices
+  building the ODD file at initial diligence or on a key-person change.
+  Trigger on "background check on [principal]", "run the principals", "check
+  the bios against the record", "any regulatory history on this manager", or
+  when a user attaches official bios or a DDQ personnel section. Do NOT use
+  for a general pre-meeting brief on a person; use the
+  professional-profile-brief skill. Do NOT use to scan a full DDQ for red
+  flags; use the ddq-red-flag-scanner skill. Never speculates about non-public
+  conduct.
 license: MIT
 metadata:
   author: latourai
-  version: '1.1'
+  version: '1.2'
 ---
 
 # Principal Background Brief
@@ -99,6 +97,9 @@ or "no items in sources checked," scoped, with registration status noted.]
 
 ### Open questions
 [Each stated neutrally, with what would resolve it.]
+
+### Checked, nothing found
+[Source — what was searched — date; registration status noted. Not a clean record.]
 
 ## Follow-ups
 | # | Question | Ask whom (manager / reference type) | Motivated by |

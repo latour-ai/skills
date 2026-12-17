@@ -1,37 +1,24 @@
 ---
 name: thesis-evidence-monitor
 description: >-
-  Proactive, thesis-based monitoring for each live position. Take the two to
-  four key debates that decide a position, from the team's debate ledger or
-  the written thesis, and read the incoming flow against them: expert-network
-  transcripts, podcasts, industry forums and employee-review sites, news,
-  filings, sell-side notes, and internal notes. Classify each item against a
-  specific debate as confirming, disconfirming, or neutral, with a strength
-  rating and the exact passage cited; build a per-position feed organized by
-  debate rather than keyword; flag an alert only when a debate moves or new
-  primary data lands; and produce a weekly digest per position that leads
-  with the disconfirming evidence. Reads from whatever is connected (a
-  transcript library, a research mailbox in Outlook or Gmail, file storage,
-  a market data source) or from attached material, with the ledger location,
-  sources and alert preferences saved once in a short first-run setup. For
-  research analysts and portfolio managers on fundamental long/short and
-  long-only equity teams. Trigger on "monitor the thesis on this position",
-  "read the flow against our debates", "what came in this week that moves
-  the thesis", "set up a thesis feed for the book", "did anything disconfirm
-  the short", "classify these transcripts against the key debates", "set up
-  thesis-evidence-monitor", "change my thesis-evidence-monitor settings", or
-  when a user attaches a debate ledger and a batch of new sources. Do NOT use
-  for maintaining the debate ledger itself; use the key-debates-ledger skill,
-  which this skill feeds. Do NOT use for an allocator's watchlist of hedge
-  funds; use the fund-news-alert skill. Do NOT use for triaging sell-side
-  notes as a category; use the sellside-research-triage skill. Do NOT use
-  for synthesizing a batch of expert calls on one question; use the
-  expert-call-synthesis skill. The skill proposes ledger updates and never
-  rewrites the thesis on its own.
+  Thesis-based monitoring for each live position. Takes the two to four key
+  debates that decide a position, from the debate ledger or written thesis,
+  and reads the incoming flow against them (transcripts, news, filings,
+  sell-side notes). Classifies each item against a specific debate as
+  confirming, disconfirming, or neutral, with a strength rating and the
+  passage cited; alerts only when a debate moves or new primary data lands;
+  and produces a weekly digest per position that leads with the disconfirming
+  evidence. Ledger location, sources and alert preferences are saved in a
+  one-time setup. For research analysts and PMs on fundamental equity teams.
+  Trigger on "monitor the thesis on this position", "what came in this week
+  that moves the thesis", a request to set up or change the skill's settings,
+  or a ledger attached with new sources. Do NOT use to maintain the ledger
+  itself; use the key-debates-ledger skill. Do NOT use for a hedge fund
+  watchlist; use the fund-news-alert skill.
 license: MIT
 metadata:
   author: latourai
-  version: '1.0'
+  version: '1.1'
 ---
 
 # Thesis Evidence Monitor
@@ -107,7 +94,12 @@ Length follows the substance: cover what the task needs and leave out filler sec
 Direction: [long / short] | Debates: [n] | Items read: [n] | Alerts this week: [n]
 Labels are relative to the team's current view on each debate.
 
+## Alerts
+- [Debate] — [disconfirming / confirming / new primary data] — [strength] — "[exact passage]" — [source, date]
+[or: No alerts this cycle.]
+
 ## Debate 1 — [question] — current view: [view]
+Would confirm: [observations] | Would disconfirm: [observations]
 Disconfirming:
 - [Strength] — "[exact passage]" — [source, date, speaker role]
 Confirming:

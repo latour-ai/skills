@@ -4,26 +4,21 @@ description: >-
   Turn messy source material into a concise executive briefing (500 words or
   fewer). For executives, founders, investors, consultants, and operators who
   need to quickly understand a topic, meeting, company, market, project, or
-  decision context. Trigger on "brief me", "executive summary", "executive
-  briefing", "decision brief", "what do I need to know", "catch me up",
-  "prepare me for", "summarize this for a meeting", "key takeaways",
-  "background context", "what's important here", "TL;DR", "bottom line",
-  "prep me", "distill this", "boil this down", or "what matters here". Also
-  trigger when the user provides articles, meeting notes, PDFs, memos, or
-  pasted text and wants a summary for a busy reader or decision-maker, even
-  without the word "briefing", or is preparing for a meeting, board session,
-  or investor call and wants to understand background material quickly.
-  Source-agnostic: works from whatever material is attached, pasted, or
-  pointed to. Do NOT use to learn a topic from general knowledge with no
-  source material; use the teach-me skill. Do NOT use for a brief on a person
-  before a meeting; use the professional-profile-brief skill. Do NOT use to
-  turn a call transcript into follow-ups and action items; use the
-  call-transcript-followup skill. Do NOT use to build slides; use the
-  idea-to-slide skill.
+  decision context. Trigger on "brief me", "executive summary", "decision
+  brief", "what do I need to know", "catch me up", "key takeaways", "TL;DR",
+  "bottom line", "distill this", or when the user provides articles, meeting
+  notes, PDFs, memos, or pasted text and wants a summary for a busy reader or
+  decision-maker, even without the word "briefing". Works from whatever
+  material is attached, pasted, or pointed to. Do NOT use to learn a topic
+  from general knowledge with no source material; use the teach-me skill. Do
+  NOT use for a brief on a person before a meeting; use the
+  professional-profile-brief skill. Do NOT use to turn a call transcript into
+  follow-ups and action items; use the call-transcript-followup skill. Do NOT
+  use to build slides; use the idea-to-slide skill.
 license: MIT
 metadata:
   author: latourai
-  version: '1.1'
+  version: '1.2'
 ---
 
 # Executive Briefing
@@ -51,8 +46,6 @@ This matters because executives make decisions based on briefings. An unsupporte
 7. Write the briefing in the output format below.
 
 ## Output format
-
-Length follows the substance: cover what the task needs and leave out filler sections, restated summaries, and boilerplate.
 
 Use this exact structure. Keep the total briefing to 500 words or fewer unless the user requests otherwise.
 

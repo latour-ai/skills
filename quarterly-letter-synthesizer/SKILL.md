@@ -2,25 +2,23 @@
 name: quarterly-letter-synthesizer
 description: >-
   Synthesize a stack of manager quarterly letters into a single cross-manager
-  memo for allocators, fund-of-funds analysts, OCIOs, and family offices.
-  Letters can be attached, or pulled from the folder or mailbox where they
-  arrive (SharePoint / OneDrive, Google Drive, Box, Dropbox, a local folder,
-  Outlook or Gmail); that location, the manager roster and any standing
-  questions are set once in a short first-run setup, which also lets the
-  skill find last quarter's letters for the comparison. Trigger on phrases
-  like "synthesize these letters," "what are my managers
-  saying this quarter," "summarize the quarterly letters," "cross-manager
-  themes," "compare these investor letters," "read these letters and tell me
-  what stands out," "set up quarterly-letter-synthesizer," "change my
-  quarterly-letter-synthesizer settings," or when the user uploads multiple manager letters (PDFs
-  or text) and wants themes, divergences, positioning shifts, or
+  memo: shared themes, divergences, positioning shifts against prior letters,
+  and contradictions, with quotes. Letters can be attached or pulled from the
+  connected folder or mailbox where they arrive; that location, the manager
+  roster and any standing questions are saved in a one-time setup. For
+  allocators, fund-of-funds analysts, OCIOs, and family offices. Trigger on
+  "synthesize these letters", "what are my managers saying this quarter",
+  "summarize the quarterly letters", "cross-manager themes", "compare these
+  investor letters", a request to set up or change the skill's settings, or
+  when the user uploads multiple manager letters and wants themes or
   contradictions surfaced. Do NOT use for a single manager's quarterly
-  check-in. Do NOT use for a first look at a new manager — use the hedge-fund-diligence skill. Do NOT use for
-  drafting your own LP letter — use the lp-update-generator skill.
+  check-in. Do NOT use for a first look at a new manager; use the
+  hedge-fund-diligence skill. Do NOT use to draft your own LP letter; use the
+  lp-update-generator skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Quarterly Letter Synthesizer
@@ -73,7 +71,7 @@ On later runs, read the settings and don't re-ask. Setup never blocks a first ru
 4. **Find the divergences.** Where do managers take opposite sides of the same question? These are the most valuable findings — quote both sides.
 5. **Diff against prior letters (if provided).** For each manager: what changed in positioning, tone, or argument? Flag explicit reversals and *silent* reversals (a previously emphasized theme that simply disappeared).
 6. **Flag contradictions.** A manager saying something inconsistent with their own prior letter, or with their stated strategy, gets quoted side by side with both dates.
-7. **Write the memo** using the output format below, with every claim attributed to a specific manager and letter. Every manager in the stack appears at least once in the memo.
+7. **Write the memo** using the output format below, with every claim attributed to a specific manager and letter. Every manager in the stack appears at least once in the memo. Answer each standing question from setup and each question in the request, attributed the same way.
 
 ## Output format
 
@@ -110,6 +108,9 @@ Letters reviewed: [N] | Managers: [list] | Prior letters available: [Y/N per man
 
 ## 8. Questions for manager calls
 [3–7 specific questions, each tied to a finding above.]
+
+## Standing and requested questions
+- **[Question]** — [what each manager who addressed it said, with quote and page; "no manager addressed this" where true]
 
 ## Not covered in these letters
 [Topics the user might expect that no manager addressed.]

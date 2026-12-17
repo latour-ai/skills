@@ -2,29 +2,23 @@
 name: regulatory-exam-binder
 description: >-
   Turn an SEC examination document request list into an organized, indexed
-  production — mapping each request item to responsive firm records,
-  surfacing the gaps where a policy exists but testing evidence does not,
-  drafting narrative responses to examiner interview questions from the
-  firm's actual policies, and producing a prioritized remediation list. Also
-  runs as a mock exam against current exam priorities before any letter
-  arrives. The firm profile and the locations of the compliance manual,
-  records inventory and filings are recorded once in a short first-run
-  setup. For chief compliance officers, compliance analysts, and COOs at
-  registered investment advisers, private fund managers, and broker-dealers.
-  Trigger on phrases like "we got an exam letter," "SEC document request,"
-  "prep for the exam," "run a mock exam," "map this request list," "what are
-  we missing for the exam," "deficiency letter prep," "examiner interview
-  questions," "set up regulatory-exam-binder," "change my
-  regulatory-exam-binder settings," or when a user uploads an examination
-  request list, compliance manual, or annual review document. Do NOT use for
-  screening marketing material against the Marketing Rule — use the
-  marketing-compliance-prescreen skill. Do NOT use for evaluating an
-  external manager's compliance program — use the ddq-red-flag-scanner
-  skill. Not legal advice; involve counsel.
+  production: map each request item to responsive firm records, surface the
+  gaps where a policy exists but testing evidence does not, draft narrative
+  responses to examiner interview questions from the firm's actual policies,
+  and produce a prioritized remediation list. Also runs as a mock exam before
+  any letter arrives. The firm profile and the locations of the compliance
+  manual, records inventory and filings are saved in a one-time setup. For
+  chief compliance officers, compliance analysts, and COOs at registered
+  investment advisers, private fund managers, and broker-dealers. Trigger on
+  "we got an exam letter", "SEC document request", "prep for the exam", "run a
+  mock exam", a request to set up or change the skill's settings, or when a
+  user uploads an examination request list or compliance manual. Do NOT use to
+  screen marketing material; use the marketing-compliance-prescreen skill. Not
+  legal advice; involve counsel.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Regulatory Exam Binder
