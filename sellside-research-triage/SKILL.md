@@ -1,36 +1,24 @@
 ---
 name: sellside-research-triage
 description: >-
-  Triage a batch of sell-side research — a morning's notes pasted or
-  attached, a folder of PDFs, a forwarded-email export, or the research
-  mailbox or shared folder itself when one is connected — against a
-  coverage list and the desk's current key debates: rating and estimate
-  changes on covered names flagged first with the analyst's stated reason,
-  notes carrying a genuinely new argument or data point summarized in two
-  sentences with a "why you care" line, and everything else dismissed in one
-  line as maintenance, duplicative, or off-coverage. Ends with a verdict on
-  the two or three notes actually worth opening today, in priority order.
-  Reads research from Microsoft 365 (Outlook) or Google Workspace (Gmail),
-  from file storage (SharePoint / OneDrive, Google Drive, Box, Dropbox, a
-  local folder), or from what the user attaches; the coverage list, debates
-  and research location are saved once in a short first-run setup. For
-  research analysts and PMs at any fund drowning in broker flow. Trigger
-  on phrases like "triage this morning's research," "what's in the broker
-  notes," "anything worth reading in this pile," "any estimate changes on
-  our names," "sort my research inbox," "which of these notes matter,"
-  "set up sellside-research-triage," "change my sellside-research-triage
-  settings," or when a user drops a stack of sell-side notes with a
-  coverage list. Do NOT
-  use for triaging a general email inbox for action items — use the
-  inbox-triage skill. Do NOT use for a mixed reading pile of newsletters,
-  memos, and alerts; this skill is built for broker research. Do NOT use for
-  the earnings call or results themselves — use the
-  earnings-call-extractor skill. A triage verdict is a reading decision,
-  not a view on any security.
+  Triage a batch of sell-side research (a morning's notes pasted or attached,
+  a folder of PDFs, or a connected research mailbox or shared folder) against
+  a coverage list and the desk's key debates: rating and estimate changes on
+  covered names first with the analyst's stated reason, notes with a genuinely
+  new argument or data point summarized in two sentences, and everything else
+  dismissed in one line. Ends with the two or three notes worth opening today,
+  in priority order. The coverage list, debates and research location are
+  saved in a one-time setup. For research analysts and PMs drowning in broker
+  flow. Trigger on "triage this morning's research", "anything worth reading
+  in this pile", "sort my research inbox", a request to set up or change the
+  skill's settings, or a stack of sell-side notes with a coverage list. Do NOT
+  use to triage a general inbox; use the inbox-triage skill. Do NOT use for
+  the earnings call itself; use the earnings-call-extractor skill. A reading
+  decision, not a view on any security.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Sell-Side Research Triage
@@ -48,7 +36,7 @@ The debates dimension is what elevates triage from filtering to research. A note
 ## Inputs
 
 **Required:**
-- The batch of research: pasted notes, attached PDFs, a folder of files, or a forwarded-email export. The skill works entirely from this material when nothing is connected. Where the research mailbox or folder named in setup is connected, the skill pulls the batch itself (by default, everything since the last triage or the last 24 hours, whichever is shorter).
+- The batch of research: pasted notes, attached PDFs, a folder of files, or a forwarded-email export. The skill works entirely from this material when nothing is connected. Where the research mailbox or folder named in setup is connected, the skill pulls the batch itself (by default, everything since the last saved triage, or the last 24 hours if there is no earlier triage on file; say at the top which window was used).
 - The coverage list: the tickers the desk owns or actively follows, from setup or given with the request
 
 **Optional but high-value:**

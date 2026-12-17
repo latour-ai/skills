@@ -1,41 +1,27 @@
 ---
 name: call-transcript-followup
 description: >-
-  Turn a raw meeting, sales call, client call, or expert-call transcript into
-  a clean post-call package: an executive summary, key takeaways, decisions,
-  action items with owners and due dates, open questions, risks, and a short
-  CRM note. The transcript can be pasted, attached, or pulled from a
-  connected meeting tool (Zoom, Teams, Fireflies, Granola, Otter). For
-  investment firms, business development and lead generation teams,
-  consultants, advisors, executives, and client-facing teams who need to
-  convert conversations into next steps. Trigger on "process this call",
-  "summarize this transcript", "action items from this meeting", "post-call
-  summary", "follow-up from my call with [name]", "write the CRM note for
-  this call", or when the user provides a transcript or meeting notes. Do
-  NOT use when no transcript or recording exists; use the no-recording
-  skill. Do NOT use for investment committee meetings; use the
-  ic-minutes-generator skill. Do NOT use to combine several expert calls into
-  one view; use the expert-call-synthesis skill. Do NOT use for public
-  earnings calls; use the earnings-call-extractor skill.
+  Turn a meeting, sales call, client call, or expert-call transcript into a
+  post-call package: an executive summary, key takeaways, decisions, action
+  items with owners and due dates, open questions, risks, and a short CRM
+  note. The transcript can be pasted, attached, or pulled from a connected
+  meeting tool. For investment firms, business development teams, consultants,
+  advisors, and client-facing teams who need to convert conversations into
+  next steps. Trigger on "process this call", "summarize this transcript",
+  "action items from this meeting", "post-call summary", "write the CRM note
+  for this call", or when the user provides a transcript or meeting notes. Do
+  NOT use when no transcript or recording exists; use the no-recording skill.
+  Do NOT use for investment committee meetings; use the ic-minutes-generator
+  skill. Do NOT use to combine several expert calls into one view; use the
+  expert-call-synthesis skill. Do NOT use for public earnings calls; use the
+  earnings-call-extractor skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Call Transcript Follow-Up
-
-## When to Use This Skill
-
-Load this skill when the user:
-
-- Pastes or attaches a raw call or meeting transcript
-- Shares meeting notes and asks for a structured summary
-- Asks to extract action items, decisions, or takeaways from a conversation
-- Needs a post-call package for a client, investor, or partner meeting
-- Is in a lead generation or business development context and needs to document a prospect call
-
-This skill is optimized for investment firms and lead generation workflows, but applies broadly to any client-facing or advisory context.
 
 ## Inputs
 

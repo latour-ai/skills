@@ -2,38 +2,29 @@
 name: linkedin-post-generator
 description: >-
   Turn a rough idea, notes, a link, or an existing article into a polished
-  LinkedIn post in the user's own voice. Focuses on a first one to three
-  lines that earn the "see more" click (a curiosity gap, a contrarian
-  statement, or a direct statement of value), a short-paragraph rhythm that
-  is casual and concise without being melodramatic, and none of the phrases
-  that mark a post as machine-written. The user's voice samples, audience,
-  topics, phrases to avoid and any firm rules on social posts are set once in
-  a short first-run setup. For executives and professionals building a
-  reputation in their field. Trigger on "write a LinkedIn post", "LinkedIn
-  post about", "turn this into a post", "adapt this for LinkedIn", "draft a
-  LinkedIn update", "rewrite this post", "set up linkedin-post-generator",
-  "change my linkedin-post-generator settings", or when the user shares an
-  idea or article and asks for LinkedIn content. Do NOT use for long-form
-  articles, newsletters or email. Do NOT use to check a post against
-  marketing rules; use the marketing-compliance-prescreen skill. Do NOT use
-  for a weekly market recap; use the weekly-market-recap-writer skill. The
-  post is returned as text to copy; the skill never publishes.
+  LinkedIn post in the user's own voice: a first one to three lines that earn
+  the "see more" click, a short-paragraph rhythm that is casual and concise
+  without being melodramatic, and none of the phrases that mark a post as
+  machine-written. The user's voice samples, audience, topics, phrases to
+  avoid and any firm rules on social posts are saved in a one-time setup. For
+  executives and professionals building a reputation in their field. Trigger
+  on "write a LinkedIn post", "turn this into a post", "adapt this for
+  LinkedIn", "rewrite this post", a request to set up or change the skill's
+  settings, or when the user shares an idea or article and asks for LinkedIn
+  content. Do NOT use for long-form articles, newsletters or email. Do NOT use
+  to check a post against marketing rules; use the
+  marketing-compliance-prescreen skill. Do NOT use for a weekly market recap;
+  use the weekly-market-recap-writer skill. Returns text to copy; never
+  publishes.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
-# LinkedIn Post Writer
+# LinkedIn Post Generator
 
-## When to Use This Skill
-
-Load this skill whenever the user:
-
-- Shares an idea, rough notes, or article and asks for a LinkedIn post
-- Asks to write, draft, or improve a LinkedIn post
-- Wants help with thought leadership content for LinkedIn
-- Is an executive or professional building personal brand awareness
+## Inputs
 
 The source material can be typed, pasted, attached, or given as a link to read. If a link can't be opened, ask for the text.
 
@@ -81,7 +72,7 @@ Create information asymmetry. The reader knows something is missing and wants th
 
 > "Most feedback conversations fail before they start. Not because the feedback is wrong. Because the timing is."
 
-> "I've hired 40+ people. The best interview question I ever used wasn't a question at all."
+> "After 40+ hires, the best interview question I ever used wasn't a question at all."
 
 ### 2. Contrarian Statement
 Disagree with a widely held belief in your industry. Be specific — vague contrarianism is noise.
@@ -291,7 +282,7 @@ When the user provides input (idea, notes, article, or rough draft), read the sa
 
 5. **Close cleanly** — one landing line, not a paragraph.
 
-6. **Offer the user one variation** — if the opening mode is ambiguous, offer a contrarian version and a value-delivery version so they can choose.
+6. **Offer one alternate hook** when two opening modes fit about equally well.
 
 ---
 

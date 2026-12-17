@@ -1,34 +1,24 @@
 ---
 name: lp-meeting-prep-brief
 description: >-
-  Compile a one-page briefing before any LP meeting: the relationship
-  timeline and who-knows-whom from CRM and email history, the LP's current
-  holdings across the firm's funds with performance framed in the metrics
-  they use, open items promised or requested in prior conversations, recent
-  news about their organization worth acknowledging, and the five questions
-  they are most likely to ask — each with a suggested answer — plus anything
-  sensitive the partner should raise proactively. Reads the relationship
-  record from whatever the firm runs: a CRM (Salesforce, HubSpot, Dynamics
-  365, DealCloud, Affinity), email and calendar (Microsoft 365 / Outlook or
-  Google Workspace / Gmail), meeting notes and file storage, chosen once in
-  a short first-run setup, or from exports and notes the user attaches. For
-  IR, fundraising, and BD teams at private equity, private credit, hedge
-  fund, real assets, and venture managers, and the partners they send into
-  the room. Trigger on phrases like "prep me for the [LP] meeting,"
-  "briefing for [pension] on Thursday," "what do I need to know before I see
-  [LP]," "meeting prep for [investor]," "build the one-pager for tomorrow's
-  LP call," "set up lp-meeting-prep-brief," "change my lp-meeting-prep-brief
-  settings," or when a user names a scheduled LP meeting and attaches
-  relationship materials. Do NOT use for capturing what happened after the
-  meeting — use the call-transcript-followup skill. Do NOT use for a
-  multi-meeting conference schedule — use the conference-prep-planner skill.
-  Do NOT use for a deep profile of one individual — use the
-  professional-profile-brief skill. LP data is confidential; assume a
-  firm-approved AI environment.
+  Compile a one-page briefing before an LP meeting: the relationship timeline
+  and who-knows-whom from CRM and email history, the LP's holdings across the
+  firm's funds with performance in the metrics they use, open items promised
+  or requested in prior conversations, recent news about their organization,
+  and the five questions they are most likely to ask with suggested answers.
+  Reads the connected CRM, email, calendar and file storage chosen in a
+  one-time setup, or exports and notes the user attaches. For IR, fundraising,
+  and BD teams at fund managers and the partners they send into the room.
+  Trigger on "prep me for the [LP] meeting", "briefing for [pension] on
+  Thursday", "what do I need to know before I see [LP]", a request to set up
+  or change the skill's settings, or a named LP meeting with relationship
+  materials attached. Do NOT use to capture what happened after the meeting;
+  use the call-transcript-followup skill. Do NOT use for a conference
+  schedule; use the conference-prep-planner skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # LP Meeting Prep Brief
@@ -98,8 +88,6 @@ On later runs, read the settings and don't re-ask. Setup never blocks a first ru
 ## Output format
 
 One page is the contract; the skeleton adapts to what the record supports.
-
-Length follows the substance: cover what the task needs and leave out filler sections, restated summaries, and boilerplate.
 
 ```
 # LP Meeting Brief — [LP name]

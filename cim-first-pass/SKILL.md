@@ -2,27 +2,23 @@
 name: cim-first-pass
 description: >-
   Turn a CIM, teaser, or management presentation into a first-pass private
-  equity deal screen memo — what the business does, revenue model, customer
+  equity deal screen memo: what the business does, revenue model, customer
   concentration, financial snapshot with page references, what the banker is
-  emphasizing vs. avoiding, red flags, fit-vs-mandate checklist, and questions
-  for the banker. The fund's mandate and investment criteria are saved once in
-  a short first-run setup, so every later screen is judged against them
-  without re-asking. For private equity, growth equity, and private credit
-  deal teams screening inbound deals. Trigger on "first pass on this CIM",
-  "screen this deal", "review this teaser", "what do you think of this CIM",
-  "summarize this management deck", "is this deal worth a look", "deal
-  screen", "should we pursue this", "set up cim-first-pass", "change my
-  cim-first-pass settings", or when the user uploads or pastes a CIM,
-  confidential information memorandum, information memorandum, teaser, or
-  sell-side management presentation. Do NOT use for public companies — use
-  the public-company-first-pass skill. Do NOT use for hedge fund manager
-  materials — use the hedge-fund-diligence skill. Do NOT use for drafting the
-  full committee memo — use the ic-memo-drafter skill. Do NOT use for checking
-  what's in a data room.
+  emphasizing versus avoiding, red flags, a fit-vs-mandate checklist, and
+  questions for the banker. The fund's mandate and criteria are saved in a
+  one-time setup. For private equity, growth equity, and private credit deal
+  teams screening inbound deals. Trigger on "first pass on this CIM", "screen
+  this deal", "review this teaser", "is this deal worth a look", "should we
+  pursue this", a request to set up or change the skill's settings, or when
+  the user uploads a CIM, information memorandum, teaser, or sell-side
+  management presentation. Do NOT use for public companies; use the
+  public-company-first-pass skill. Do NOT use for hedge fund manager
+  materials; use the hedge-fund-diligence skill. Do NOT use to draft the full
+  committee memo; use the ic-memo-drafter skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # CIM First Pass

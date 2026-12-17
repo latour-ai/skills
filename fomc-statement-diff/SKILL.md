@@ -8,18 +8,17 @@ description: >-
   trading the text or something else. Works for the FOMC and equally for ECB,
   BoE, BoJ, BoC, and RBA statements. For macro and rates portfolio managers,
   traders, multi-asset investors, economists, and market strategists. Trigger
-  on phrases like "diff the FOMC statement," "what changed from last meeting,"
-  "redline the Fed statement," "is this hawkish or dovish," "read the ECB
-  statement against the last one," "Fed day," "what did they take out," "dot
-  plot changes," or when a user pastes two central bank statements. Requires
-  both statements to be provided — it never reconstructs a statement from
-  memory. Do NOT use for summarizing a speech or testimony from a single
-  official. Do NOT use for a company earnings call — use the
-  earnings-call-extractor skill. Not investment advice.
+  on "diff the FOMC statement", "what changed from last meeting", "redline the
+  Fed statement", "is this hawkish or dovish", "Fed day", "dot plot changes",
+  or when a user pastes two central bank statements. Requires both statements
+  to be provided; it never reconstructs a statement from memory. Do NOT use to
+  summarize a speech or testimony from a single official. Do NOT use for a
+  company earnings call; use the earnings-call-extractor skill. Not investment
+  advice.
 license: MIT
 metadata:
   author: latourai
-  version: '1.1'
+  version: '1.2'
 ---
 
 # FOMC Statement Diff
@@ -55,12 +54,10 @@ Doing that comparison by hand under time pressure is exactly the kind of task wh
 4. **Read the structural signals** that live above the word level: the order of the risk sentence, whether inflation or employment is discussed first, the balance-of-risks language, the conditionality of the forward guidance, and any change in the description of the policy stance itself.
 5. **Note the vote and any dissents,** including who dissented and in which direction, and whether the dissent composition changed from the prior meeting.
 6. **Summarize the SEP if released:** median path changes for the current and following years, the movement of the distribution (not just the median — a median that holds while the tails shift is itself the story), and changes to the longer-run rate, growth, unemployment, and inflation projections.
-7. **Deliver the verdict:** net hawkish, net dovish, or on-hold relative to the prior meeting, and the single most significant change. Commit to a call.
+7. **Deliver the verdict:** net hawkish, net dovish, or neutral relative to the prior meeting, and the single most significant change. Commit to a call.
 8. **Compare text against tape.** Given the market reaction, assess whether the move is consistent with what the text actually says, and name the plausible alternative explanations if it is not — a SEP surprise, a leak-to-consensus repricing, positioning unwind, or the market front-running the press conference.
 
 ## Output format
-
-Length follows the substance: cover what the task needs and leave out filler sections, restated summaries, and boilerplate.
 
 ```
 # [FOMC / ECB / BoE / BoJ] Statement Diff — [meeting date] vs. [prior meeting date]

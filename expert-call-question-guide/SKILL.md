@@ -1,28 +1,24 @@
 ---
 name: expert-call-question-guide
 description: >-
-  Prepare a prioritized question guide for an upcoming expert network call —
-  Tegus, AlphaSense, GLG, Third Bridge, or direct — from the analyst's
-  thesis, model assumptions, and prior transcripts on the name. Sequences
-  questions deliberately (rapport, landscape, the money questions, sensitive
-  topics last), phrases them to elicit specifics rather than generalities,
-  tailors every block to what this expert's vantage point can actually
-  answer, pre-writes follow-up probes for the likely evasions, and marks the
-  one question the call cannot end without answering. For public equity
-  analysts and PMs, private equity and growth deal teams, and credit
-  analysts running channel work. Trigger on phrases like "prep my expert
-  call," "question guide for tomorrow's call," "what should I ask this
-  expert," "call with a former [role] at [company]," "help me prep for this
-  Tegus call," or when a user describes an upcoming expert call and their
-  open questions. Do NOT use for synthesizing completed transcripts after
-  the calls — use the expert-call-synthesis skill; this one runs before the
-  call, that one runs after the stack. Do NOT use for prepping a management
-  meeting at a conference — use the conference-prep-planner skill. Observes
-  expert network compliance limits.
+  Prepare a prioritized question guide for an upcoming expert network call
+  from the analyst's thesis, model assumptions, and prior transcripts on the
+  name. Sequences questions deliberately (rapport, landscape, the money
+  questions, sensitive topics last), phrases them to elicit specifics, tailors
+  every block to what this expert's vantage point can actually answer,
+  pre-writes follow-up probes for likely evasions, and marks the one question
+  the call cannot end without answering. For public equity analysts and PMs,
+  private equity and growth deal teams, and credit analysts running channel
+  work. Trigger on "prep my expert call", "question guide for tomorrow's
+  call", "what should I ask this expert", "call with a former [role] at
+  [company]", or when a user describes an upcoming expert call and their open
+  questions. Do NOT use to synthesize completed transcripts after the calls;
+  use the expert-call-synthesis skill. Observes expert network compliance
+  limits.
 license: MIT
 metadata:
   author: latourai
-  version: '1.1'
+  version: '1.2'
 ---
 
 # Expert Call Question Guide
@@ -144,4 +140,4 @@ The guide's structure encodes interviewing practice that analysts rarely get tau
 
 ## Works well with
 
-This skill and **expert-call-synthesis** are the two halves of one loop: this one designs the next call from the frontier, that one redraws the frontier from the completed stack — and its next-call list is this skill's best input. Run **thesis-red-team** before a call series to sharpen which assumptions deserve the expensive minutes, and **conference-prep-planner** when the meeting is with management rather than an expert.
+This skill and **expert-call-synthesis** are the two halves of one loop: this one designs the next call from the frontier, that one redraws the frontier from the completed stack — and its next-call list is this skill's best input. Run **thesis-red-team** before a call series to sharpen which assumptions deserve the expensive minutes.

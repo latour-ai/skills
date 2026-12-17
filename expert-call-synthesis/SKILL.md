@@ -1,26 +1,24 @@
 ---
 name: expert-call-synthesis
 description: >-
-  Synthesize a stack of expert network call transcripts — Tegus, AlphaSense,
-  GLG, Third Bridge, or internal — into one structured view of a company or
-  industry: points of genuine consensus, real disagreements with each side
-  attributed and credibility-weighted by vantage point, every quantitative
-  data point in a sourced table, how expert views shifted over the date range,
-  and the open questions nobody answered, framed as the next call list. For
-  public equity analysts and PMs, private equity and growth deal teams, and
-  credit analysts running channel work. Trigger on phrases like "synthesize
-  these expert calls," "what did the experts say," "pull together these
-  transcripts," "where do the experts disagree," "channel check summary,"
-  "read these Tegus calls," "what am I still missing on this name," or when a
+  Synthesize a stack of expert network call transcripts into one structured
+  view of a company or industry: points of genuine consensus, real
+  disagreements with each side attributed and weighted by vantage point, every
+  quantitative data point in a sourced table, how views shifted over the date
+  range, and the open questions nobody answered, framed as the next call list.
+  For public equity analysts and PMs, private equity and growth deal teams,
+  and credit analysts running channel work. Trigger on "synthesize these
+  expert calls", "what did the experts say", "where do the experts disagree",
+  "channel check summary", "what am I still missing on this name", or when a
   user uploads multiple expert call transcripts on one company or sector. Do
-  NOT use for a single earnings call — use the earnings-call-extractor skill.
-  Do NOT use for a podcast episode — use the investment-podcast-analyzer
-  skill. Do NOT use for building a sector map from public sources — use the
+  NOT use for a single earnings call; use the earnings-call-extractor skill.
+  Do NOT use for a podcast episode; use the investment-podcast-analyzer skill.
+  Do NOT use to build a sector map from public sources; use the
   market-map-builder skill. Observes expert network compliance limits.
 license: MIT
 metadata:
   author: latourai
-  version: '1.1'
+  version: '1.2'
 ---
 
 # Expert Call Synthesis

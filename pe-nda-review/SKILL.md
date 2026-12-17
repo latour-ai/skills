@@ -3,26 +3,22 @@ name: pe-nda-review
 description: >-
   Review an inbound NDA or confidentiality agreement from the buy-side
   perspective and produce a severity-ranked issue memo with suggested markup
-  language — non-solicit scope and duration, standstills, affiliate and
-  portfolio company attribution, term length, definition breadth, residuals,
-  employee and customer contact restrictions, financing tree exclusivity, and
-  return-or-destroy obligations — ending in a sign-as-is / sign-with-markups /
-  send-to-counsel call. The firm's house positions, fund structure, and
-  signing rules are saved once in a short first-run setup, so every NDA is
-  judged against the same playbook. For private equity, growth equity, credit, and
-  corporate development teams turning routine process NDAs; associates, VPs,
-  and in-house counsel. Trigger on phrases like "review this NDA," "can we
-  sign this," "check this confi," "what's wrong with this NDA," "mark up this
-  confidentiality agreement," "is this standstill a problem," "banker sent an
-  NDA," "set up pe-nda-review," "change my pe-nda-review settings," or when a user uploads an NDA, confidentiality agreement, or CA from a
-  sell-side process. Do NOT use for a hedge fund side letter — use the
-  side-letter-term-extractor skill. Do NOT use for a credit agreement — use
-  the credit-agreement-covenant-extractor skill. This is a commercial screen,
-  not legal advice.
+  language (non-solicit scope, standstills, affiliate and portfolio company
+  attribution, term, definition breadth, residuals, return-or-destroy), ending
+  in a sign-as-is, sign-with-markups, or send-to-counsel call. The firm's
+  house positions, fund structure, and signing rules are saved in a one-time
+  setup. For private equity, growth equity, credit, and corporate development
+  teams turning routine process NDAs. Trigger on "review this NDA", "can we
+  sign this", "check this confi", "mark up this confidentiality agreement", a
+  request to set up or change the skill's settings, or when a user uploads an
+  NDA or confidentiality agreement from a sell-side process. Do NOT use for a
+  hedge fund side letter; use the side-letter-term-extractor skill. Do NOT use
+  for a credit agreement; use the credit-agreement-covenant-extractor skill. A
+  commercial screen, not legal advice.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # PE NDA Review
@@ -131,7 +127,7 @@ Issues: [N] deal-blocker / [N] negotiate / [N] acceptable
 | Remedies / fee shifting | | | |
 
 ## Redline-ready markup block
-[All proposed changes in one copy-paste block for the turn.]
+[All proposed changes in one copy-paste block for the turn. Draft language, subject to counsel review before it goes back.]
 ```
 
 ## Buy-side clause checklist

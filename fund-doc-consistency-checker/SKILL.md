@@ -1,34 +1,24 @@
 ---
 name: fund-doc-consistency-checker
 description: >-
-  Cross-check the firm's governing and disclosure documents — PPM, LPA, Form
-  ADV Parts 1 and 2A, DDQ, pitch deck, website disclosures — against each
-  other whenever any of them changes, and surface every contradiction with
-  the exact conflicting passages side by side, cited to document, page, and
-  section: fee terms and offsets, capacity, strategy and concentration
-  limits, key-person provisions, expense allocation, redemption terms. Rates
-  each conflict as direct contradiction, material inconsistency, or wording
-  drift, recommends conforming edits with a view on which document governs,
-  and summarizes what must change before the revised document is used. Where
-  the current document set lives, the firm's settled document hierarchy and
-  its extra standing topics are recorded once in a short first-run setup.
-  For CCOs, compliance teams, and fund counsel liaisons at investment
-  advisers and fund managers. Trigger on phrases like "check the revised PPM
-  against everything," "does the deck match the ADV," "consistency sweep
-  before the amendment," "cross-check our fund docs," "did the fee language
-  drift," "compare the DDQ to the LPA," "set up
-  fund-doc-consistency-checker," "change my fund-doc-consistency-checker
-  settings," or when a user uploads multiple fund documents with one
-  revised. Do NOT use for prescreening a single marketing piece against the
-  Marketing Rule — use the marketing-compliance-prescreen skill. Do NOT use
-  for extracting side letter terms — use the side-letter-term-extractor
-  skill. Surfaces conflicts for the compliance officer and counsel to
-  resolve; never rewrites a governing document on its own, and never invents
-  a passage or citation.
+  Cross-check a firm's governing and disclosure documents (PPM, LPA, Form ADV,
+  DDQ, pitch deck, website disclosures) against each other whenever one
+  changes, and surface every contradiction with the conflicting passages side
+  by side, cited to document, page, and section: fees and offsets, capacity,
+  strategy and concentration limits, key-person provisions, expense
+  allocation, redemption terms. Rates each conflict and recommends conforming
+  edits with a view on which document governs. Document locations and
+  hierarchy are saved in a one-time setup. For CCOs, compliance teams, and
+  fund counsel liaisons. Trigger on "check the revised PPM against
+  everything", "does the deck match the ADV", "cross-check our fund docs", a
+  request to set up or change the skill's settings, or multiple fund documents
+  uploaded with one revised. Do NOT use to prescreen one marketing piece; use
+  the marketing-compliance-prescreen skill. Do NOT use to extract side letter
+  terms; use the side-letter-term-extractor skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Fund Doc Consistency Checker
@@ -131,7 +121,7 @@ normally speak to.]
 The topics where the set comes apart, and how to read severity:
 
 - **Fees and offsets** — the highest-yield sweep. Breakpoints rounded in the deck, offset percentages that moved in the LPA amendment but not the ADV brochure, fee bases described as committed capital in one document and invested capital in another. Almost never cosmetic: a fee inconsistency between ADV and offering documents is a classic deficiency, and between LPA and PPM it is an investor-terms problem.
-- **Expense allocation** — the current enforcement sweet spot. What the fund bears versus the manager, especially consultants, travel, broken-deal costs, and anything the ADV describes more narrowly than the LPA permits. Treat any expense-language divergence as material until shown otherwise.
+- **Expense allocation** — a recurring enforcement focus. What the fund bears versus the manager, especially consultants, travel, broken-deal costs, and anything the ADV describes more narrowly than the LPA permits. Treat any expense-language divergence as material until shown otherwise.
 - **Capacity and fund size** — the deck's "capacity-constrained at $X" against the LPA's absence of any cap, or a hard cap amended away while the DDQ still cites it. Exam-relevant when capacity was used as a selling point.
 - **Strategy and concentration limits** — the PPM's "up to 15% in a single position" against the DDQ's "typically 10%, maximum 12." Investors diligenced the tighter number; the governing document permits the looser one. Material almost by definition, because limits are what LPs actually rely on.
 - **Key person** — the provision's named individuals versus the team the deck currently markets; departures that updated the website but not the DDQ. A stale key-person answer in diligence materials is an ODD credibility hit and, where the LPA provision no longer matches reality, a governance problem.

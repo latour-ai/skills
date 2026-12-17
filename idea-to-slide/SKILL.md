@@ -5,23 +5,20 @@ description: >-
   user pastes a slide title, loose notes, an outline or a draft deck; the
   skill asks the three highest-leverage questions one at a time (what the
   slide must say, how it should look, and the one change that would make it
-  great), offers more, and builds as soon as the user says stop. Builds an
-  HTML deck, a PowerPoint file, or Google Slides, in the firm's own brand or
-  PowerPoint template, chosen once in a short first-run setup. For corporate
-  and investment professionals who present to a room or circulate decks:
-  trainers, analysts, IR and business development teams, managers preparing
-  a team update. Trigger on "turn this into a slide", "make a slide from
-  this", "slide this idea", "help me build this deck", "fix this slide",
-  "set up idea-to-slide", "change my slide settings", or when the user dumps
-  slide content in a slide-building context. Do NOT use for a fund marketing
-  one-pager; use the fund-marketing-one-pager skill. Do NOT use to summarize
-  source material into a written briefing; use the executive-briefing skill.
-  Do NOT use to check an external deck against marketing rules; use the
-  marketing-compliance-prescreen skill.
+  great) and builds as soon as the user says stop. Builds an HTML deck, a
+  PowerPoint file, or Google Slides in the firm's brand or template, chosen in
+  a one-time setup. For corporate and investment professionals who present or
+  circulate decks. Trigger on "turn this into a slide", "make a slide from
+  this", "help me build this deck", "fix this slide", a request to set up or
+  change the skill's settings, or slide content dumped in a slide-building
+  context. Do NOT use for a fund marketing one-pager; use the
+  fund-marketing-one-pager skill. Do NOT use for a written briefing; use the
+  executive-briefing skill. Do NOT use to check a deck against marketing
+  rules; use the marketing-compliance-prescreen skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Idea to Slide
@@ -104,7 +101,7 @@ The round has a fixed shape. Ask one question per message, wait for the answer, 
 If the idea already settles the framing and title, say so in a line and spend the question on the missing info.
 
 **Question 2 of 3: visual setup.** Settle how the slide looks and carries the message. Cover, in one message:
-- **Layout:** which pattern from the layout library in `references/slide-principles.md` fits (before/after, three examples, flow, comparison, framework diagram, timeline, single big number). Recommend one and give one or two alternatives.
+- **Layout:** which pattern from the layout library in `references/slide-principles.md` fits (before/after, three examples, flow, comparison, framework diagram, timeline). Recommend one and give one or two alternatives.
 - **The evidence element:** what visual proves the title: a screenshot, a chart, a diagram, a table, a quote.
 - **Icons** (only when the layout has parallel items, such as three examples or a flow): name the icon from `references/icon-library.md` you'd put on each item, so the user can swap any with one word.
 - **Focus:** the one element the accent color lands on.
@@ -137,7 +134,7 @@ Read `references/slide-principles.md` (content rules and layout library) and `re
 - Built-in style: near-white paper, dark ink text, deep blue `#2E4A85` accent with white text, titles in Lora 600, body in IBM Plex Sans. Firm brand: the same rules with the firm's accent color and fonts. Firm template: the template's own masters, fonts and colors, still with only one accented element per slide.
 - A footer line on every content slide: the source, or the firm name, on the left; the page number on the right; plus any required footer or disclaimer from the settings. When a fact came from a lookup, its source goes in the footer.
 
-**HTML deck.** Start from `assets/template.html`, which holds the style, the 1280×720 scaling stage, and keyboard and swipe navigation. `assets/example-deck.html` is a finished six-slide deck showing every main layout; copy its markup patterns rather than inventing new CSS. For a firm brand, change only the color variables (`--hl`, `--blue`) and font variables (`--display`, `--body`, and the font link) at the top of the template. Fill in `{{DECK_TITLE}}` and `{{N}}` (the slide count), and replace the `{{SLIDES}}` comment with the slide sections. Make the first slide visible and give every other slide the `hidden` attribute. Use the icon markup and CSS from `references/icon-library.md`.
+**HTML deck.** Start from `assets/template.html`, which holds the style, the 1280×720 scaling stage, and keyboard and swipe navigation. `assets/example-deck.html` is a finished six-slide deck showing every main layout; copy its markup patterns rather than inventing new CSS (except its icons: take those from the icon library). For a firm brand, change the color variables (`--hl`, `--blue`) in all three places the template sets them (`:root`, the dark-mode media query, and `[data-theme="dark"]`) and font variables (`--display`, `--body`, and the font link) at the top of the template. Fill in `{{DECK_TITLE}}` and `{{N}}` (the slide count), and replace the `{{SLIDES}}` comment with the slide sections. Make the first slide visible and give every other slide the `hidden` attribute. Use the icon markup and CSS from `references/icon-library.md`.
 
 **PowerPoint.** Use the environment's PowerPoint tool or skill. Start from the firm's template if one is set; otherwise set a 16:9 layout with the look above. Build each layout from the library with native, editable shapes, text boxes and tables (never a picture of an HTML slide), so colleagues can edit it. Put the spoken track in the speaker notes when the user gave one.
 

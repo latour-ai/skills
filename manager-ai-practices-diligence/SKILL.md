@@ -1,46 +1,24 @@
 ---
 name: manager-ai-practices-diligence
 description: >-
-  Add an AI-practices module to the diligence file on an external manager —
-  hedge fund, private markets, or long-only — built from the manager's DDQ
-  responses, ODD questionnaire, vendor and service-provider list, policies,
-  and call notes. It maps where AI sits in the manager's investment and
-  operating process: which workflows are model-assisted, what data goes to
-  which outside vendors and under what stated terms, whether outputs that
-  reach an investment decision or an investor document are reviewed by a
-  person before they are relied on, who owns changes to models, prompts, and
-  tools, and what the record of errors and incidents looks like. Each
-  finding is labeled as stated by the manager or evidenced by a document,
-  missing and evasive answers are flagged, and the output is a one-page
-  summary for the diligence file plus the follow-up question set for the
-  manager call. Run on every name in the pipeline and at re-underwriting.
-  The allocator's own AI expectations and the location of its manager files
-  (SharePoint / OneDrive, Google Drive, Box, Dropbox, a local folder) are
-  set once in a short first-run setup, so every module is built the same
-  way.
-  For ODD analysts, research analysts, and compliance staff at
-  fund-of-funds, OCIOs, endowments, foundations, pensions, and family
-  offices. Trigger on phrases like "diligence their AI use," "how is this
-  manager using AI," "AI-enabled strategy diligence," "add the AI module to
-  the ODD file," "what are they sending to model vendors," "build the AI
-  questions for the manager call," "set up manager-ai-practices-diligence,"
-  "change my manager-ai-practices-diligence settings," or when a user
-  attaches a manager's DDQ
-  and asks about AI, machine learning, or model governance. Do NOT use for
-  the full first look at a new manager — use the hedge-fund-diligence
-  skill. Do NOT use as the complete operational review and findings memo —
-  this module is one section that feeds it. Do NOT use
-  for a red-flag read of the whole DDQ — use the ddq-red-flag-scanner
-  skill. Do NOT use to review your own firm's AI workflows — use the
-  ai-workflow-audit skill. Do NOT use to diligence a vendor your own firm
-  is onboarding; this module covers external managers only. Findings describe the
-  manager's practices as stated and evidenced; questions of data licensing
-  or rights are routed to counsel, and nothing here is a legal conclusion
-  or investment advice.
+  Add an AI-practices module to the diligence file on an external manager,
+  built from the manager's DDQ responses, ODD questionnaire, vendor list,
+  policies, and call notes. Maps which workflows are model-assisted, what data
+  goes to which vendors on what terms, whether outputs are reviewed by a
+  person before they are relied on, and the record of errors. Findings are
+  labeled as stated or evidenced, and the output is a one-page summary plus
+  follow-up questions for the manager call. The allocator's AI expectations
+  and file location are saved in a one-time setup. For ODD, research, and
+  compliance staff at allocators. Trigger on "diligence their AI use", "how is
+  this manager using AI", a request to set up or change the skill's settings,
+  or a manager's DDQ attached with a question about AI or model governance. Do
+  NOT use for a first look at a manager; use the hedge-fund-diligence skill.
+  Do NOT use to review your own firm's AI workflows; use the ai-workflow-audit
+  skill. Not legal or investment advice.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Manager AI Practices Diligence
@@ -188,4 +166,4 @@ and tested] — [label per point]
 
 ## Works well with
 
-The module is one section of the full operational due diligence file, and its missing and evasive answers sit naturally alongside the whole-document read from **ddq-red-flag-scanner**. On a new manager, **hedge-fund-diligence** frames the investment case the AI findings inform, and its reference-check questions are the place to carry the sharpest follow-ups to former employees and service providers. At re-underwriting, rerun the module and carry the changes into the annual manager review, where a material new AI dependency belongs in the what-changed register.
+The module is one section of the full operational due diligence file, and its missing and evasive answers sit naturally alongside the whole-document read from **ddq-red-flag-scanner**. On a new manager, **hedge-fund-diligence** frames the investment case the AI findings inform, and its reference-check questions are the place to carry the sharpest follow-ups to former employees and service providers. At re-underwriting, rerun the module and carry the changes into the firm's annual manager review.

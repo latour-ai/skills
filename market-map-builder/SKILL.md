@@ -2,25 +2,23 @@
 name: market-map-builder
 description: >-
   Build a sourced market map of a sector for VC and growth investors:
-  segmentation logic, players per segment with funding stage and amounts
-  (each dated and sourced), recent entrants and exits, and whitespace
-  observations. Researches from a connected private-market data source
-  (PitchBook, S&P Capital IQ, Preqin, AlphaSense or similar) where there is
-  one, plus company announcements, filings and the open web; flags stale or
-  conflicting funding data and never invents a company. Trigger on "market
-  map of [sector]", "map the [space] landscape", "who's building in
-  [category]", "competitive landscape for [sector]", "what companies are in
-  [space]", "whitespace in [market]", "landscape analysis", or when a user
-  names a sector or theme and wants to know the players, funding activity
-  and gaps. Do NOT use for deep research on a single company; use the
-  tear-sheet-private-co or public-company-first-pass skill. Do NOT use to
-  put a dollar size on the market; use the market-sizing-builder skill. Do
-  NOT use for prepping on a specific LP or person; use the
+  segmentation logic, players per segment with funding stage and amounts (each
+  dated and sourced), recent entrants and exits, and whitespace observations.
+  Researches from a connected private-market data source where there is one,
+  plus company announcements, filings and the open web; flags stale or
+  conflicting funding data and never invents a company. Trigger on "market map
+  of [sector]", "map the [space] landscape", "who's building in [category]",
+  "competitive landscape for [sector]", "whitespace in [market]", "landscape
+  analysis", or when a user names a sector or theme and wants to know the
+  players, funding activity and gaps. Do NOT use for deep research on a single
+  company; use the tear-sheet-private-co or public-company-first-pass skill.
+  Do NOT use to put a dollar size on the market; use the market-sizing-builder
+  skill. Do NOT use to prep on a specific LP or person; use the
   lp-meeting-prep-brief or professional-profile-brief skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Market Map Builder

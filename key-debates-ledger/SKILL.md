@@ -1,33 +1,24 @@
 ---
 name: key-debates-ledger
 description: >-
-  Maintain an explicit bull/bear debate ledger for each significant
-  position: the two to four decidable questions that will actually
-  determine the outcome, the current evidence on each side with source and
-  date cited, and the pre-registered upcoming data point most likely to
-  resolve each debate. As new filings, earnings transcripts, sell-side
-  notes, and internal call notes arrive, it files each data point against
-  the ledger — bull side, bear side, or neither — flags when the balance
-  of evidence has meaningfully shifted, screens for genuinely new debates,
-  and retires settled ones with the evidence that settled them. For
-  research analysts and PMs running fundamental equity and credit books.
-  Ledgers are kept as dated files in the firm's own file storage (SharePoint
-  / OneDrive, Google Drive, Box, Dropbox, a local folder) or passed in by
-  hand, with the location saved once in a short first-run setup. Trigger on
-  phrases like "update the debates ledger," "what are the key debates on
-  [ticker]," "does this change the debate," "build a debates ledger from
-  this thesis memo," "where does this data point land," "what would change
-  our mind on this name," "set up key-debates-ledger," "change my
-  key-debates-ledger settings," or when a user pastes new material against
-  an existing ledger. Do NOT use to extract a single earnings call
-  into a memo — use the earnings-call-extractor skill. Do NOT use to
-  stress-test the whole thesis adversarially — use the thesis-red-team
-  skill. Do NOT use to synthesize a stack of expert transcripts — use the
-  expert-call-synthesis skill. Not investment advice.
+  Maintain an explicit bull/bear debate ledger for each significant position:
+  the two to four decidable questions that will determine the outcome, the
+  evidence on each side with source and date, and the upcoming data point most
+  likely to resolve each debate. As new filings, transcripts, sell-side notes,
+  and call notes arrive, files each data point against the ledger, flags when
+  the balance of evidence has shifted, screens for new debates, and retires
+  settled ones. Ledgers are dated files in the firm's file storage, with the
+  location saved in a one-time setup. For research analysts and PMs running
+  fundamental equity and credit books. Trigger on "update the debates ledger",
+  "what are the key debates on [ticker]", "does this change the debate", a
+  request to set up or change the skill's settings, or new material pasted
+  against a ledger. Do NOT use to extract one earnings call; use the
+  earnings-call-extractor skill. Do NOT use to stress-test the whole thesis;
+  use the thesis-red-team skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Key Debates Ledger
@@ -130,13 +121,16 @@ an existing debate, or declined — with reasoning. Or "none raised."]
 ## Resolved log
 | Debate | Verdict | Settled by | Date |
 |---|---|---|---|
+
+## Background risks and premises (not ledger debates)
+[Worries that could not be made decidable, and premises no near-term evidence can move.]
 ```
 
 ## Decidable questions versus vague worries
 
 A ledger slot is expensive — there are only four — and a vague worry occupying one produces circular meetings forever, because no evidence can ever move it. The test for every debate:
 
-- **It's falsifiable.** Some observable outcome would count against each side. "Competition is a risk" fails — nothing that could happen next quarter settles it. "Will [entrant]'s launch take more than 200bps of share in [segment] by FY26?" passes: share data will arrive and land on one side.
+- **It's falsifiable.** Some observable outcome would count against each side. "Competition is a risk" fails — nothing that could happen next quarter settles it. "Will [entrant]'s launch take more than 200bps of share in [segment] within the next four quarters?" passes: share data will arrive and land on one side.
 - **Evidence can update it.** Named sources — filings, KPIs, transcripts, channel data — bear on it directly. "Is management good?" fails; "will management hit the [metric] target they guided without cutting [the investment line]?" updates every quarter.
 - **It has a horizon.** A debate no evidence can touch for five years is a premise, not a debate; note it as one and spend the slots on questions the next four quarters can move.
 - **Rewriting is the move, not deletion.** Behind most vague worries sits a real decidable question. "Margin sustainability" becomes "is the FY gross-margin bridge driven by mix (durable) or by the input-cost tailwind (reverting)?" The worry names a topic; the debate names the mechanism in dispute.

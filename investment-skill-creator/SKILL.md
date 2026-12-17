@@ -1,25 +1,24 @@
 ---
 name: investment-skill-creator
 description: >-
-  Generate high-quality AI skill ideas for investment firms by turning recurring
-  workflows, bottlenecks and professional judgment loops into reusable skill
-  concepts. Use this skill whenever an investment professional, allocator,
-  fundraiser, IR professional, GP, LP, analyst, CIO, BD professional or executive
-  wants to identify new AI workflows worth building. Trigger on phrases like "help
-  me come up with skill ideas," "what AI workflows should we build," "what skills
-  would be useful for our investment team," "what skills would help our
-  fundraisers," "generate AI use cases for my firm," "find workflow ideas," "turn
-  this process into a skill," "what should we add to our skills library," or any
-  request to brainstorm, prioritize or design new reusable AI skills for
-  investment, fundraising, IR, diligence, research, outreach, monitoring,
-  reporting or internal productivity. Do NOT use for a full interview-based
-  review of how a team works with a prioritized adoption roadmap; use the
-  ai-workflow-audit skill. Do NOT use to learn what AI can do in general; use
-  the teach-me skill.
+  Generate high-quality AI skill ideas for investment firms by turning
+  recurring workflows, bottlenecks and professional judgment loops into
+  reusable skill concepts, scored and ranked. For investment professionals,
+  allocators, fundraisers, IR and BD professionals, GPs, LPs, analysts, CIOs
+  and executives who want to identify new AI workflows worth building. Trigger
+  on "help me come up with skill ideas", "what AI workflows should we build",
+  "what skills would be useful for our investment team", "generate AI use
+  cases for my firm", "turn this process into a skill", "what should we add to
+  our skills library", or any request to brainstorm, prioritize or design new
+  reusable AI skills for investment, fundraising, IR, diligence, research,
+  monitoring, reporting or internal productivity. Do NOT use for a full
+  interview-based review of how a team works with a prioritized adoption
+  roadmap; use the ai-workflow-audit skill. Do NOT use to learn what AI can do
+  in general; use the teach-me skill.
 license: MIT
 metadata:
   author: latourai
-  version: '1.1'
+  version: '1.2'
 ---
 
 # Investment Skill Creator
@@ -60,78 +59,7 @@ A good skill idea should have:
 
 ## Primary Users
 
-This skill supports both investment professionals and fundraisers.
-
-### Investment Professionals
-
-Examples:
-
-- Public equity analysts
-- Hedge fund analysts
-- Private equity investors
-- Credit investors
-- Allocators
-- Fund-of-funds analysts
-- OCIO teams
-- CIOs
-- Family office investment teams
-- Investment committee members
-
-Common workflows:
-
-- Company research
-- Manager diligence
-- Earnings call analysis
-- IC memo preparation
-- Portfolio monitoring
-- Risk review
-- Market research
-- Public filings review
-- Competitive analysis
-- Meeting preparation
-- Diligence question generation
-
-### Fundraisers and Capital Formation Professionals
-
-Examples:
-
-- Investor relations professionals
-- Business development professionals
-- Placement agents
-- Fund marketing teams
-- Client portfolio managers
-- Fundraising partners
-- Emerging managers
-- Family office relationship managers
-
-Common workflows:
-
-- LP meeting prep
-- Prospect research
-- Investor personalization
-- Fund positioning
-- Objection handling
-- Post-meeting follow-up
-- CRM cleanup
-- LP update drafting
-- Consultant database responses
-- Capital introduction materials
-- Thought leadership
-
-### Both Audiences
-
-Some skills serve both investment and fundraising teams.
-
-Examples:
-
-- Strategy explainer
-- Market commentary builder
-- Portfolio update generator
-- Meeting transcript follow-up
-- Professional profile brief
-- Fund overview builder
-- Diligence FAQ generator
-- Investor question answerer
+This skill supports investment professionals, fundraisers and capital-formation teams, and teams that span both.
 
 ## Core Principle
 
@@ -308,16 +236,6 @@ Score each skill idea from 1 to 5.
 | Risk manageability | Whether compliance and hallucination risks can be controlled |
 | Demo value | Whether the skill is impressive and easy to show |
 
-Prioritize skills with:
-
-- High frequency
-- High pain
-- High repeatability
-- Clear inputs
-- Useful outputs
-- Manageable risk
-- Strong demo value
-
 Avoid skills that require unavailable private data, complex integrations or
 unclear user behavior unless the user explicitly wants an advanced build.
 
@@ -375,7 +293,7 @@ Meeting and Inbox Prep / Investment Research / Investor Relations and Outreach /
 [Where the model could hallucinate, overstate, misclassify or create compliance risk. Include practical controls.]
 
 **Build priority:**  
-High / Medium / Low
+High / Medium / Low (rubric total: [n]/35; lowest-scoring dimension: [name])
 
 **Why this is valuable:**  
 [One sentence explaining the business value.]
@@ -468,6 +386,13 @@ Guidance to give the user when drafting or reviewing a skill:
   leave setup out of one-shot analysis skills.
 - Use invented names in examples. Keep client names and personal details out
   of the skill file.
+- Keep the frontmatter to the standard keys (name, description, license,
+  compatibility, metadata, allowed-tools). The name is lowercase letters,
+  digits and hyphens, at most 64 characters, and matches the folder. The
+  description is at most 1,024 characters: what the skill does, who it is
+  for, a few trigger phrases, and the nearest skill it should not be
+  confused with. Keep SKILL.md under about 500 lines and move long reference
+  material into a references/ file the skill points to.
 
 ## Guidance for Investment-Focused Ideas
 
@@ -548,16 +473,9 @@ Some of the best library skills work across both investment and fundraising.
 Favor both-audience skills when the workflow sits between investment content and
 external communication.
 
-Example ideas:
-
-- Strategy Explainer
-- Market Commentary Builder
-- Portfolio Update Drafter
-- Professional Profile Brief
-- Meeting Transcript Follow-Up
-- Investment Narrative Refiner
-- Diligence FAQ Builder
-- Investor Question Answerer
+Example ideas: Strategy Explainer, Market Commentary Builder, Portfolio Update
+Drafter, Investment Narrative Refiner, Diligence FAQ Builder, Investor Question
+Answerer.
 
 For these, explicitly show how the same skill adapts:
 
@@ -576,20 +494,3 @@ For these, explicitly show how the same skill adapts:
 ## Tone
 
 Practical and specific, in the language investment firms use.
-
-Default to:
-
-- Specific
-- Finance-native
-- Commercially aware
-- Concise
-- Skeptical without being cynical
-- Useful rather than exhaustive
-
-Avoid:
-
-- AI hype
-- Generic productivity language
-- Overly technical jargon
-- Vague transformation claims
-- "This will revolutionize your firm" language

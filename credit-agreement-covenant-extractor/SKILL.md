@@ -1,27 +1,24 @@
 ---
 name: credit-agreement-covenant-extractor
 description: >-
-  Extract the complete covenant package from a credit agreement, indenture,
-  or term sheet into a page-cited structured abstract — financial covenants
-  and step-downs, negative covenant baskets, the full EBITDA definition with
-  every add-back, and change-of-control and prepayment terms — then flag
-  off-market or borrower-friendly provisions against standard formulations.
-  For private credit and direct lending teams, leveraged finance analysts,
-  distressed and special situations investors, and CLO managers. Trigger on
-  phrases like "extract the covenants," "what are the covenants in this
-  credit agreement," "read this indenture," "abstract this loan agreement,"
-  "what's the EBITDA definition," "how much RP capacity do they have," "is
-  this doc off-market," "build a key terms sheet," or when the user uploads a
-  credit agreement, indenture, note purchase agreement, unitranche facility,
-  or term sheet. Do NOT use for checking a quarterly compliance certificate
-  against terms already extracted — that is ongoing monitoring. Do NOT use
-  for screening an M&A target's CIM — use the cim-first-pass skill. Do NOT
-  use for a hedge fund side letter — use the side-letter-term-extractor
-  skill. This is a document abstract, not legal advice.
+  Extract the complete covenant package from a credit agreement, indenture, or
+  term sheet into a page-cited abstract: financial covenants and step-downs,
+  negative covenant baskets, the full EBITDA definition with every add-back,
+  and change-of-control and prepayment terms. Flags off-market or
+  borrower-friendly provisions against standard formulations. For private
+  credit and direct lending teams, leveraged finance analysts, distressed and
+  special situations investors, and CLO managers. Trigger on "extract the
+  covenants", "read this indenture", "abstract this loan agreement", "what's
+  the EBITDA definition", "how much RP capacity do they have", "is this doc
+  off-market", or when the user uploads a credit agreement, indenture, note
+  purchase agreement, or term sheet. Do NOT use to screen an M&A target's CIM;
+  use the cim-first-pass skill. Do NOT use for a hedge fund side letter; use
+  the side-letter-term-extractor skill. Do NOT use to check a quarterly
+  compliance certificate. A document abstract, not legal advice.
 license: MIT
 metadata:
   author: latourai
-  version: '1.1'
+  version: '1.2'
 ---
 
 # Credit Agreement Covenant Extractor
@@ -52,7 +49,7 @@ The terms that hurt a lender show up years later, and they are almost never in t
 3. **Extract financial covenants.** For each: the ratio, its full formula, testing frequency, first test date, step-down schedule with dates, equity cure rights (how many, how often, whether cure proceeds count as EBITDA or debt reduction, whether over-cure is permitted), and whether the covenant is maintenance or incurrence. For revolver-only springing covenants, note the utilization trigger.
 4. **Itemize the EBITDA definition in full.** Every add-back, separately listed, with: whether it is capped (and the cap's basis — % of EBITDA, dollar, or uncapped), whether there is a look-forward period for synergies and cost savings, whether "run-rate" or "annualized" appears, and whether add-backs are subject to a single overall cap. This section is usually the single most important output.
 5. **Extract negative covenants and size every basket.** Restricted payments, debt incurrence (including free-and-clear/incremental capacity, ratio-based incurrence, and MFN protection with any sunset), investments, liens, asset sales and reinvestment rights, affiliate transactions, restricted/unrestricted subsidiary designation rights. For each basket, give the fixed dollar amount, the grower component if any (usually % of total assets or EBITDA), and the conditions to use it. Lien subordination and non-pro-rata exchange rights, alongside unrestricted subsidiary designation, are addressed explicitly even where the language is standard.
-6. **Extract prepayment and control terms.** Mandatory prepayments (excess cash flow sweep and its step-downs, asset sale and debt issuance sweeps, reinvestment periods), call protection and soft-call, change of control definition and whether the deal is portable, and any anti-net-short or disqualified-lender provisions.
+6. **Extract prepayment and control terms.** Mandatory prepayments (excess cash flow sweep and its step-downs, asset sale and debt issuance sweeps, reinvestment periods), call protection and soft-call, change of control definition and whether the deal is portable, and any anti-net-short or disqualified-lender provisions. Also pull the reporting covenants: delivery deadlines for financial statements and compliance certificates, and any lender-call rights.
 7. **Run the off-market flag pass** using the checklist below, judged against the stated or inferred deal type.
 8. **Compute headroom where the inputs allow it,** labeling every derived figure and showing the arithmetic. If current financials were not provided, say so rather than estimating.
 9. **Write the one-page key terms abstract** the monitoring team will use going forward.
@@ -86,13 +83,13 @@ Assessment: [how much reported EBITDA could plausibly be adjusted, and on what]
 ## Negative Covenants & Basket Capacity
 | Covenant | Fixed basket | Grower | Conditions to use | § |
 |---|---|---|---|---|
-Restricted payments | | | |
-Debt incurrence (free-and-clear) | | | |
-Ratio debt | | | |
-Investments | | | |
-Liens | | | |
-Asset sales / reinvestment | | | |
-Unrestricted subsidiary designation | | | |
+| Restricted payments | | | | |
+| Debt incurrence (free-and-clear) | | | | |
+| Ratio debt | | | | |
+| Investments | | | | |
+| Liens | | | | |
+| Asset sales / reinvestment | | | | |
+| Unrestricted subsidiary designation | | | | |
 Available amount / builder basket: [starting balance, build formula, conditions] [§]
 MFN: [spread, scope, sunset] [§]
 

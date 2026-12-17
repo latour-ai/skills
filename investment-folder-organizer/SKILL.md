@@ -6,21 +6,19 @@ description: >-
   convention. For investment professionals who inherit or build deal and
   diligence folders: allocators reviewing a hedge fund, public-equity
   analysts, private equity deal teams, venture investors. Works on a local
-  folder or a folder in connected file storage (SharePoint / OneDrive, Google
-  Drive, Box, Dropbox), and is non-destructive: it copies originals into a new
-  organized folder and does not move or delete them. Trigger on "organize this
-  deal folder", "clean up these diligence files", "sort and rename these
-  documents", "structure my data room", "put these investment files in
-  order", "organize this fund's folder", or when the user shares a folder
-  full of pitch decks, CIMs, financials, DDQs, term sheets, letters or memos
-  and wants it made navigable. Do NOT use for organizing non-investment
-  folders (photos, code repositories, personal documents). Do NOT use to
-  analyze the documents themselves; use the cim-first-pass or
-  hedge-fund-diligence skill.
+  folder or a folder in connected file storage, and is non-destructive: it
+  copies originals into a new organized folder and never moves or deletes
+  them. Trigger on "organize this deal folder", "clean up these diligence
+  files", "sort and rename these documents", "structure my data room",
+  "organize this fund's folder", or when the user shares a folder of pitch
+  decks, CIMs, financials, DDQs, term sheets, letters or memos and wants it
+  made navigable. Do NOT use for non-investment folders (photos, code
+  repositories, personal documents). Do NOT use to analyze the documents
+  themselves; use the cim-first-pass or hedge-fund-diligence skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Investment Folder Organizer
@@ -55,7 +53,7 @@ everything, including nested subfolders — these get flattened into the new
 structure. List files with their type and size. For a local folder:
 
 ```bash
-find "<source_folder>" -type f -not -name '.*' -printf '%P\t%s bytes\n' | sort
+find "<source_folder>" -type f -not -name '.*' -exec wc -c {} + | sort -k2
 ```
 
 For a folder in connected storage, list its contents through that connection.
@@ -77,20 +75,19 @@ slide / first sheet plus the filename is typically decisive. Read more only when
   usually suffices.
 - Sample large files — don't burn context reading a 300-page data dump end to end.
 
-Read `references/taxonomy.md` for the folder definitions, the content-based
-classification tie-breakers (e.g. Marketing vs. Research, Financials vs. Legal), and
-the full DocType vocabulary. Consult it whenever a placement is non-obvious. If that
-file isn't present in this installation, classify from the folder table in step 3.
+Classify using the folder table in step 3. Where a file could sit in two folders,
+place it by who produced it and why: material the target made to present itself goes
+to 01; the investor's own analysis goes to 05; anything signed or filed with a
+regulator goes to 04.
 
 ### 3. Build the plan
 For every file, decide three things: which of the eight folders, the new filename,
-and a confidence level. Assemble them into a plan JSON (schema in the script header
-and below). Set `confidence` to `medium`/`low` and add a one-line `note` for anything
+and a confidence level. Assemble them into a plan (shape below). Set `confidence` to `medium`/`low` and add a one-line `note` for anything
 you're unsure about; route genuinely unclassifiable files to `99_Unsorted`. These
 get surfaced in the index for the user to review, which is far better than a
 confident misfile.
 
-The eight folders (defined fully in `references/taxonomy.md`):
+The eight folders:
 
 | Folder | Holds |
 | --- | --- |
@@ -105,8 +102,9 @@ The eight folders (defined fully in `references/taxonomy.md`):
 
 **Naming:** `YYYY-MM-DD_DocType_Descriptor.ext` — date first (use the content date,
 fall back to file mtime), PascalCase DocType, short hyphenated descriptor, no
-company/fund name (the parent folder carries it). Full rules and examples are in
-`references/taxonomy.md`.
+company/fund name (the parent folder carries it). Use a short, consistent DocType
+per document kind, for example PitchDeck, CIM, TearSheet, Financials, Model, DDQ,
+LPA, TermSheet, NDA, ICMemo, InvestorLetter, MeetingNotes, Bio.
 
 ### 4. Preview, then execute
 Show the user a compact summary of the plan before copying — counts per folder and
@@ -114,22 +112,7 @@ any files headed to `99_Unsorted` or flagged low-confidence. Invite a
 quick correction. For a small set you can list every rename; for a large set, show
 the per-folder counts plus the flagged items and a handful of representative renames.
 
-To preview mechanically without copying, run the script with `--dry-run`.
-
-Write the plan to a JSON file, then run the executor. By default the output folder is
-a sibling named `<SourceName> (Organized)`:
-
-```bash
-python scripts/organize.py --plan /path/to/plan.json
-# add --dry-run first if you want a no-write preview
-```
-
-The script handles the deterministic, error-prone parts so you don't have to:
-canonicalizing folder names, sanitizing filenames, preserving extensions, resolving
-name collisions (`-2`, `-3`, …), copying with `copy2`, and writing `00_INDEX.md`.
-
-The script works on local paths. If it isn't present in this installation, or the
-folder is in connected storage, do the same job directly: create the eight folders,
+After the user confirms, create the eight folders,
 copy each file under its new name with its extension and modified date preserved,
 add `-2`, `-3` to colliding names, and write `00_INDEX.md` listing every file's
 original path, new location, confidence and note, with a "Needs review" section for

@@ -2,33 +2,28 @@
 name: earnings-call-extractor
 description: >-
   Turn a raw earnings call transcript for a public company into a structured
-  equity memo about half the length: an executive snapshot, a metrics table
-  with year-over-year changes exactly as stated, separate CEO and CFO
-  sections, guidance, every analyst question with an answer-quality rating,
-  Q&A themes, red flags, and a condensed transcript. The transcript can be
+  equity memo: an executive snapshot, a metrics table with year-over-year
+  changes as stated, separate CEO and CFO sections, guidance, every analyst
+  question with an answer-quality rating, Q&A themes, red flags, and a
+  condensed transcript about half the original length. The transcript can be
   attached, pasted, or pulled from a connected market data or transcript
-  source (AlphaSense, FactSet, Bloomberg, S&P Capital IQ) or the company's
-  investor relations page when the user names the company and quarter. For
-  public equity analysts and portfolio managers. Trigger on "earnings call",
-  "earnings transcript", "Q1/Q2/Q3/Q4 call", "conference call transcript",
-  "earnings memo", "process this transcript", "summarize the earnings call",
-  "extract the financials", "what did management say", "pull the Q&A", or
-  when the user provides a long transcript-like text with speaker labels,
-  analyst questions and financial metrics. Do NOT use to file the call's data
-  points against a position's open debates; use the key-debates-ledger
-  skill. Do NOT use for a claim-by-claim fact-versus-sentiment table scored
-  against thesis factors; use the claim-sentiment-extractor skill. Do NOT
-  use for a first look at the company itself; use the
-  public-company-first-pass skill. No buy, sell or hold recommendation.
+  source or the company's investor relations page. For public equity analysts
+  and portfolio managers. Trigger on "earnings call", "earnings transcript",
+  "summarize the earnings call", "what did management say", or when the user
+  provides a transcript with speaker labels, analyst questions and financial
+  metrics. Do NOT use to file the call's data points against a position's
+  debates; use the key-debates-ledger skill. Do NOT use for a claim-by-claim
+  fact-versus-sentiment table; use the claim-sentiment-extractor skill. No
+  buy, sell or hold recommendation.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Earnings Call Transcript Extractor
 
-Transform raw earnings call transcripts into clear, structured public equity memos — reducing length by roughly 50% while preserving every material financial detail, year-over-year change, and analyst question.
+Transform raw earnings call transcripts into clear, structured public equity memos that preserve every material financial detail, year-over-year change, and analyst question, ending with a condensed transcript about half the original length.
 
 ## Purpose and audience
 
@@ -69,7 +64,7 @@ These principles guide every section of the memo:
 
 **Flag vague or evasive answers.** When management gives a non-answer, redirects, or speaks in generalities instead of specifics, note it clearly. Investors care deeply about what management *won't* say.
 
-**Cut aggressively, but cut the right things.** Remove filler, greetings, thank-yous, repetition, legal boilerplate, operator instructions, safe harbor language, and generic corporate platitudes. Preserve substance. The target is ~50% reduction in overall length.
+**Cut aggressively, but cut the right things.** Remove filler, greetings, thank-yous, repetition, legal boilerplate, operator instructions, safe harbor language, and generic corporate platitudes. Preserve substance. The condensed transcript (section 9) targets roughly half the original length; the other sections are as short as the call allows.
 
 **Stay neutral.** No editorializing, no recommendations, no tone commentary beyond factual observations about answer quality. This reads like a research memo, not an opinion piece.
 
@@ -91,7 +86,7 @@ The memo is organized into 9 sections. Read `references/output-template.md` for 
 
 6. **Analyst Q&A** — Every analyst question with: asker identity, precise distillation, management answer bullets, answer-quality rating, and investor read-through.
 
-7. **Q&A Theme Summary** — 5–8 synthesized themes from the Q&A explaining what investors were collectively trying to understand.
+7. **Q&A Theme Summary** — up to 8 synthesized themes from the Q&A (fewer when the Q&A is short) explaining what investors were collectively trying to understand.
 
 8. **Red Flags, Soft Spots and Open Questions** — Neutral bullets covering anything an investor should watch: declining metrics, vague answers, analyst skepticism, aggressive assumptions.
 

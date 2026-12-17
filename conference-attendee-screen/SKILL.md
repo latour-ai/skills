@@ -1,34 +1,24 @@
 ---
 name: conference-attendee-screen
 description: >-
-  Screen a deal conference's attendee or delegate list — sector summits,
-  sponsor-lender events, industry trade shows — against a firm's live
+  Screen a deal conference's attendee or delegate list against a firm's live
   investment themes and CRM. Enriches each attendee company from public
-  sources (what it actually does, revenue or headcount signals, ownership
-  status, recent transaction news), scores it against the themes as strong
-  fit, adjacent, or no fit with a one-line reason, and cross-references CRM
-  history so the team knows who it already covers, who owns each
-  relationship, and who is genuinely new. Output is a tiered meeting target
-  list capped at a workable number, a draft outreach note per tier-1 name
-  that references something specific about the business, and an explicit
-  no-fit list with reasons so the same names never get re-screened. For PE
-  and private credit origination teams, business development, and deal
-  professionals working a conference for deal flow. Trigger on phrases like
-  "screen this attendee list," "who should we meet at [conference]," "run
-  the delegate list against our themes," "conference target list," "who's
-  worth meeting here," "sort this exhibitor list," "set up
-  conference-attendee-screen," "change my conference-attendee-screen
-  settings," or when a user uploads an attendee list alongside investment
-  themes. The firm's themes, CRM and default meeting cap are saved in a short
-  first-run setup so they are not re-entered for every conference. Do NOT use for preparing an LP
-  or fundraising conference schedule — use the conference-prep-planner
-  skill. Do NOT use for a deep brief on one individual before a meeting —
-  use the professional-profile-brief skill. Attendee lists and CRM exports
-  are confidential; assume a firm-approved AI environment.
+  sources, scores it as strong fit, adjacent, or no fit with a one-line
+  reason, and cross-references CRM history to show who is already covered and
+  who is new. Output is a capped, tiered meeting target list, a draft outreach
+  note per tier-1 name, and a no-fit list with reasons. Themes, CRM and
+  meeting cap are saved in a one-time setup. For PE and private credit
+  origination teams and deal professionals working a conference for deal flow.
+  Trigger on "screen this attendee list", "who should we meet at
+  [conference]", "run the delegate list against our themes", a request to set
+  up or change the skill's settings, or when a user uploads an attendee list
+  alongside investment themes. Do NOT use to plan an LP or fundraising
+  conference; use the conference-prep-planner skill. Do NOT use for a deep
+  brief on one individual; use the professional-profile-brief skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Conference Attendee Screen
@@ -65,12 +55,12 @@ The CRM cross-reference is the third leg, and it prevents two embarrassments tha
 
 0. **First-run setup (once, then only when asked).** Run it the first time the skill is used, or when the user says "set up conference-attendee-screen" or "change my conference-attendee-screen settings". Look first for a saved `conference-attendee-screen-settings.md` in the project's files or the folder where screens are kept; if it exists, read it and skip setup. Otherwise check which CRM and file storage are connected, pre-fill those, and ask in one message, each with a default: the live investment themes (sector, size range, ownership preference, what makes a company interesting; no default, but themes given with the current request are saved as the answer); the CRM, or "none, I'll attach an export" (default); where finished screens and no-fit lists are saved, so next year's run can find them (default: files returned to the user); the usual tier-1 cap (default 10); and who usually attends and sends outreach (default: the user). Save the answers to `conference-attendee-screen-settings.md` in plain language the user can edit, or show the block to paste into project instructions if nothing persistent can be written, then continue into the screen. On later runs read the settings and do not re-ask; themes or a cap given in a request override the saved ones for that run. If the user says "skip setup", screen with the themes in the request and the defaults.
 1. **Parse and de-duplicate the list.** Multiple attendees from one company collapse into one company entry with its people attached — the unit of screening is the company; the unit of outreach is the person, and seniority among the attendees changes who to approach.
-2. **Enrich each company from public sources:** what it actually does in one concrete sentence (not its tagline), size signals (disclosed revenue, headcount, locations, fleet — whatever the sector's honest proxy is), ownership status (founder or family, sponsor-backed and which vintage, subsidiary, public), and recent news — financings, acquisitions, leadership changes. Distinguish found facts from inference, and mark every company where reliable information could not be found rather than papering over it.
+2. **Enrich each company from public sources:** what it actually does in one concrete sentence (not its tagline), size signals (disclosed revenue, headcount, locations, fleet — whatever the sector's honest proxy is), ownership status (founder or family, sponsor-backed and which vintage, subsidiary, public), and recent news — financings, acquisitions, leadership changes. Distinguish found facts from inference, and mark every company where reliable information could not be found rather than papering over it. If no web search is available, say so, screen only on what the list and CRM state, and mark every company as not enriched. On a list too large for one run, enrich in batches and report how many companies remain.
 3. **Score against the themes** — strong fit, adjacent, or no fit — with a one-line reason naming the specific theme and the specific evidence. "Strong fit: route-based commercial services theme — 400-tech HVAC servicer, family-owned, ~$12M EBITDA by headcount proxy" earns its tier; "fits logistics" does not. The scoring discipline lives in the fit-versus-noise section below.
 4. **Cross-reference the CRM:** already covered and by whom, contacted before and what happened (a passed deal, a dormant thread, a banker relationship), or genuinely new. Prior contact is not disqualifying — a company passed on two years ago at a silly price may be the best meeting at the show — but it changes who reaches out and what the note says.
 5. **Flag conflicts between public information and the CRM** — the CRM says founder-owned, the news says a sponsor bought it last spring — explicitly, because a stale CRM record walking into a meeting is worse than no record.
 6. **Tier the targets:** tier 1 must-meet, capped at what the calendar can actually hold and ordered by fit; tier 2 opportunistic, worth a floor conversation if paths cross. Resist tier inflation — a 40-name tier 1 for a two-day conference is a skimmed list wearing a ranking.
-7. **Draft the tier-1 outreach notes** — short, specific, and referencing something real about their business (per the note anatomy below), written for the named firm attendee to send in their own voice and returned as text; nothing is sent. Adjust where a relationship owner exists: the note routes through them or references them, never around them.
+7. **Draft the tier-1 outreach notes** — short, specific, and referencing something real about their business (per the pre-meeting note bullet at the end of the fit-versus-noise section below), written for the named firm attendee to send in their own voice and returned as text; nothing is sent. Adjust where a relationship owner exists: the note routes through them or references them, never around them.
 8. **Assemble the no-fit list with reasons,** one line each, so next year's screen of the same conference starts from a decision log instead of a blank sheet — and so a colleague can audit whether a no-fit call was right.
 9. **Package for the trip:** the tiered list ordered by fit, people to approach per company, agenda intersections where the agenda was provided, and the unresolved list as its own short section — names worth a hallway question precisely because the public record was thin.
 

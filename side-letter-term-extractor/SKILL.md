@@ -2,27 +2,23 @@
 name: side-letter-term-extractor
 description: >-
   Summarize a hedge fund side letter and extract its key commercial,
-  operational, and legal terms from the GP/manager's perspective, producing
-  a Word (.docx) review memo: a key terms table with source quotes, an
+  operational, and legal terms from the manager's perspective, producing a
+  Word (.docx) review memo: a key terms table with source quotes, an
   obligation checklist with owners and deadlines, an MFN analysis, and risk
-  flags. For IR, fundraising, COO, legal, and compliance professionals at
-  hedge fund managers. Use when the user uploads, pastes, or references a
-  side letter (or a folder of side letters) and wants it summarized,
-  reviewed, term-extracted, risk-flagged, or checked for MFN, precedent, or
-  operational issues. Trigger on "review this side letter", "summarize this
-  side letter", "what did we promise this investor", "what are our
-  obligations under this side letter", "does this trigger MFN", "flag the
-  risky terms", "side letter review", or any request to understand what a
-  side letter commits the firm to. Works on a single letter (default) or
-  across funds, vintages, or vehicles. A manager-side screen: it does not
-  give legal advice or draw legal conclusions. Do NOT use for inbound NDA
-  review; use the pe-nda-review skill. Do NOT use to check fund documents
-  against each other; use the fund-doc-consistency-checker skill. Do NOT use
-  for a full contract review against a negotiation playbook.
+  flags. Works on a single letter (default) or across funds, vintages, or
+  vehicles. For IR, fundraising, COO, legal, and compliance professionals at
+  hedge fund managers. Trigger on "review this side letter", "summarize this
+  side letter", "what did we promise this investor", "what are our obligations
+  under this side letter", "does this trigger MFN", "flag the risky terms", or
+  when the user uploads, pastes, or references a side letter or a folder of
+  them. A manager-side screen: it does not give legal advice. Do NOT use for
+  inbound NDA review; use the pe-nda-review skill. Do NOT use to check fund
+  documents against each other; use the fund-doc-consistency-checker skill. Do
+  NOT use for a full contract review against a negotiation playbook.
 license: MIT
 metadata:
   author: latourai
-  version: '1.1'
+  version: '1.2'
 ---
 
 # Side Letter Term Extractor

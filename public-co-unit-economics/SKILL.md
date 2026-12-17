@@ -4,27 +4,21 @@ description: >-
   Create a public-source unit economics memo for a US-listed public company:
   how the business makes money, the best available unit of analysis, the
   latest quarter against the same quarter a year earlier, and what public
-  disclosure does not reveal. Works from company filings and disclosures,
-  found through a connected market data source (Bloomberg, FactSet, S&P
-  Capital IQ, AlphaSense, Daloopa) where there is one, otherwise SEC filings
-  and the open web, otherwise documents the user attaches. For public equity
-  analysts and portfolio managers getting up to speed on a business model.
-  Trigger on "how does [company/ticker] make money", "what's the unit
-  economics of [ticker]", "break down [company]'s business model", "what
-  drives revenue/margin for [ticker]", "build me a unit economics memo",
-  "what's the right unit of analysis for [company]", or when the user gives a
-  ticker plus a business-model question, or pastes or links an investor
-  presentation, earnings release or 10-Q and wants the model explained.
-  Produces a neutral, sourced, two-page HTML memo, not a financial model or
-  an investment recommendation. Do NOT use for a broad first look covering
-  valuation, competitors and bull/bear cases; use the
-  public-company-first-pass skill. Do NOT use to digest a single earnings
-  call; use the earnings-call-extractor skill. Do NOT use for private
-  companies; use the tear-sheet-private-co skill.
+  disclosure does not reveal. Works from a connected market data source where
+  there is one, otherwise SEC filings and the open web, otherwise documents
+  the user attaches. For public equity analysts and portfolio managers getting
+  up to speed on a business model. Trigger on "how does [company/ticker] make
+  money", "what's the unit economics of [ticker]", "what drives revenue/margin
+  for [ticker]", or a ticker or filing plus a business-model question.
+  Produces a sourced, two-page HTML memo, not a financial model or
+  recommendation. Do NOT use for a broad first look with valuation,
+  competitors and bull/bear cases; use the public-company-first-pass skill. Do
+  NOT use to digest one earnings call; use the earnings-call-extractor skill.
+  Do NOT use for private companies; use the tear-sheet-private-co skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Public Company Unit Economics Memo
@@ -68,7 +62,7 @@ Every numerical claim and every company-specific business model claim must be so
 
 Analyze public companies only.
 
-If the user provides a private company, explain that this skill is designed for companies with public filings and ask for a public ticker.
+If the user provides a private company, explain that this skill needs public filings and point them to the tear-sheet-private-co skill.
 
 ## Default Time Period
 

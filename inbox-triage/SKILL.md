@@ -1,28 +1,24 @@
 ---
 name: inbox-triage
 description: >-
-  Pre-market inbox triage for hedge fund and investment management
-  executives. Scans the user's unread email in Microsoft 365 (Outlook) or
-  Google Workspace (Gmail), or a pasted or exported message list when no
-  mailbox is connected, and surfaces only the messages that matter before the
+  Pre-market inbox triage for hedge fund and investment management executives.
+  Scans the user's unread email in a connected mailbox, or a pasted or
+  exported message list, and surfaces only the messages that matter before the
   trading day starts, sorted into high, medium and low priority with a
-  suggested action for each. The VIP sender list, market-open time and any
-  extra senders to ignore are set once in a short first-run setup. For
-  executives who receive hundreds of emails a day and need a strictly
-  filtered view. Trigger on "pre-market inbox", "morning email scan", "what's
-  urgent before the open", "check my email", "inbox triage", "morning
-  briefing", "email priorities", "what needs my attention", "any urgent
-  emails", "what did I miss overnight", "catch me up on email", "trading day
-  prep", "anything from investors", "LP emails", "compliance emails", "risk
-  alerts", "set up inbox-triage", or "change my inbox-triage settings". Do
-  NOT use to review the history of one relationship; use the
+  suggested action for each. The VIP sender list, market-open time and senders
+  to ignore are saved in a one-time setup. For executives who receive hundreds
+  of emails a day and need a strictly filtered view. Trigger on "pre-market
+  inbox", "morning email scan", "what's urgent before the open", "inbox
+  triage", "what needs my attention", "what did I miss overnight", "anything
+  from investors", a request to set up or change the skill's settings. Do NOT
+  use to review the history of one relationship; use the
   relationship-status-summarizer skill. Do NOT use to work through sell-side
-  research; use the sellside-research-triage skill. The skill reads mail
-  only: it never sends, replies, archives, deletes or marks anything as read.
+  research; use the sellside-research-triage skill. Reads mail only: it never
+  sends, replies, archives, deletes or marks anything as read.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Inbox Triage
@@ -116,7 +112,7 @@ These do not appear in the output except as counts in the footer.
 
 **Newsletters and digests:**
 
-- Any sender containing "substack", "newsletter", "digest", "noreply", "no-reply", "mailer", "notify", "updates@", "news@"
+- Any sender containing "substack", "newsletter", "digest", "noreply", "no-reply", "mailer", "notify", "updates@", "news@", unless the sender is on the VIP list or its domain, or the subject points to a High category (trade, settlement, margin, wire, NAV, risk limit, compliance, regulator, fund administrator, prime broker); those go through to Step 3
 - Mail sent through newsletter and marketing platforms (for example beehiiv.com, substack.com, mailchimp.com, hubspot.com, intercom.io)
 - Market commentary blasts, research distribution lists, morning notes from the sell side
 - Topic newsletters and daily digests of any kind

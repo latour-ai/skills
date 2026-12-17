@@ -4,27 +4,21 @@ description: >-
   Create a first-pass tear sheet on a US-listed public company: what it does,
   how it makes money, a financial snapshot, valuation context, competitors,
   recent developments, bull and bear cases, and the questions to diligence
-  next. Researches from a connected market data source (Bloomberg, FactSet,
-  S&P Capital IQ, AlphaSense, Daloopa) where there is one, otherwise SEC
-  filings and the open web, otherwise filings the user attaches. For equity
-  analysts, portfolio managers and allocators deciding whether a name
-  deserves more work. Trigger on "tear sheet", "first pass", "company
-  overview", "company profile", "what does [company] do", "tell me about
-  [ticker]", "quick look at [company]", "pull up [ticker]", "who competes
-  with [company]", "bull/bear case for [ticker]", "is [ticker] interesting",
-  "run me through [company]", or when the user gives a ticker and expects
-  research, or uploads SEC filings for synthesis. Do NOT use for private
-  companies; use the tear-sheet-private-co skill. Do NOT use for a focused
-  memo on the revenue build and unit of analysis; use the
-  public-co-unit-economics skill. Do NOT use to digest one earnings call;
-  use the earnings-call-extractor skill. Do NOT use to attack a thesis the
-  user has already written; use the thesis-red-team skill. Not for crypto,
-  mutual funds, ETFs or non-US securities. No rating, price target or
-  recommendation.
+  next. Researches from a connected market data source where there is one,
+  otherwise SEC filings and the open web, otherwise filings the user attaches.
+  For equity analysts, portfolio managers and allocators deciding whether a
+  name deserves more work. Trigger on "tear sheet", "first pass", "what does
+  [company] do", "tell me about [ticker]", "bull/bear case for [ticker]", or
+  when the user gives a ticker and expects research. Do NOT use for private
+  companies; use the tear-sheet-private-co skill. Do NOT use for a memo on the
+  revenue build and unit of analysis; use the public-co-unit-economics skill.
+  Do NOT use to digest one earnings call; use the earnings-call-extractor
+  skill. Not for crypto, funds, ETFs or non-US securities. No rating, price
+  target or recommendation.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Public Company First Pass

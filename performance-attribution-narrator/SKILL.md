@@ -2,30 +2,23 @@
 name: performance-attribution-narrator
 description: >-
   Turn raw attribution output into the performance narrative a PM, CIO, or
-  investor actually needs — return decomposed into alpha versus factor beta,
-  the largest contributors and detractors assessed against the thesis that
-  justified each position, "right for the wrong reasons" winners flagged,
-  and a drafted performance commentary section for the investor letter in
-  the firm's voice. The fund's benchmark, risk model, reporting conventions,
-  letter voice and required disclosure are recorded once in a short
-  first-run setup, so each month-end starts from the same footing. For
-  portfolio managers, CIOs, risk and quant teams, and IR professionals at
-  hedge funds, long-only managers, and multi-strategy firms. Trigger on
-  phrases like "write up the attribution," "explain the month," "why were we
-  up," "what drove performance," "draft the performance commentary," "turn
-  this attribution into a narrative," "month-end write-up," "was this alpha
-  or beta," "set up performance-attribution-narrator," "change my
-  performance-attribution-narrator settings," or when a user uploads
-  attribution output, a P&L by position or sector, or a risk model
-  decomposition. Do NOT use for drafting a full quarterly LP letter — use
-  the lp-update-generator skill. Do NOT use for synthesizing other managers'
-  letters — use the quarterly-letter-synthesizer skill. Performance
-  commentary drafted here requires compliance review before it goes to
-  investors.
+  investor needs: return decomposed into alpha versus factor beta, the largest
+  contributors and detractors assessed against the thesis that justified each
+  position, "right for the wrong reasons" winners flagged, and a drafted
+  performance commentary for the investor letter in the firm's voice. The
+  benchmark, risk model, reporting conventions, letter voice and required
+  disclosure are saved in a one-time setup. For portfolio managers, CIOs, risk
+  and quant teams, and IR professionals. Trigger on "write up the
+  attribution", "explain the month", "what drove performance", "draft the
+  performance commentary", "was this alpha or beta", a request to set up or
+  change the skill's settings, or when a user uploads attribution output, P&L
+  by position, or a risk model decomposition. Do NOT use to draft a full
+  quarterly LP letter; use the lp-update-generator skill. Commentary requires
+  compliance review before it reaches investors.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Performance Attribution Narrator

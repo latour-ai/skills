@@ -1,32 +1,24 @@
 ---
 name: ddq-answer-library-curator
 description: >-
-  Run the quarterly hygiene pass on a firm's DDQ answer library: reconcile
-  every answer against the current golden-source documents (PPM, Form ADV,
-  compliance manual, fund reports, team pages), flag every figure that no
-  longer matches the source with both values side by side, flag answers
-  referencing superseded policies, departed personnel, or prior-fund terms,
-  flag answers past their re-approval window, and identify duplicate or
-  near-duplicate answers to consolidate — outputting a fix-list grouped by
-  answer owner and ranked by risk. Where the library and the golden-source
-  documents live (SharePoint / OneDrive, Google Drive, Box, Dropbox, a local
-  folder, or exports attached each run), the re-approval window and the
-  owner roster are set once in a short first-run setup. For IR, fundraising,
-  COO, and compliance
-  teams at private equity, private credit, hedge fund, real assets, and
-  venture managers. Trigger on phrases like "audit the answer library,"
-  "scrub the DDQ library," "staleness check," "quarterly library review,"
-  "are our DDQ answers current," "dedupe the answer library," "set up
-  ddq-answer-library-curator," "change my ddq-answer-library-curator
-  settings," or when a
-  user uploads an answer library export alongside current fund documents.
-  Do NOT use for drafting responses to an incoming DDQ or consultant RFP —
-  use the ddq-response-drafter skill. Never rewrites an approved answer
-  itself; it flags, recommends, and routes to owners for re-approval.
+  Run the periodic hygiene pass on a firm's DDQ answer library: reconcile
+  every answer against the current golden-source documents, flag figures that
+  no longer match with both values side by side, flag answers referencing
+  superseded policies, departed personnel, or prior-fund terms, flag answers
+  past their re-approval window, and identify duplicates to consolidate.
+  Output is a fix-list grouped by answer owner and ranked by risk. Library
+  location, re-approval window and owner roster are saved in a one-time setup.
+  For IR, fundraising, COO, and compliance teams at fund managers. Trigger on
+  "audit the answer library", "scrub the DDQ library", "staleness check", "are
+  our DDQ answers current", "dedupe the answer library", a request to set up
+  or change the skill's settings, or when a user uploads a library export
+  alongside current fund documents. Do NOT use to draft responses to an
+  incoming DDQ or RFP; use the ddq-response-drafter skill. Never rewrites an
+  approved answer; it flags and routes to owners.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # DDQ Answer Library Curator

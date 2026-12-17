@@ -3,27 +3,22 @@ name: relationship-status-summarizer
 description: >-
   Surface where a professional relationship stands from the user's email
   record: last touchpoint, what was discussed, open threads, commitments, and
-  a suggested next move. Reads Microsoft 365 (Outlook) or Google Workspace
-  (Gmail), adds meeting dates from the calendar and logged activity from a
-  CRM where those are connected, and works from pasted or exported threads
-  when nothing is connected. Use whenever a user wants to re-engage someone,
-  prep for outreach, or get a quick status check before reaching out. Trigger
-  on "where do I stand with [Name]", "catch me up on my history with [Name]",
-  "what's my relationship with [Name]", "when did I last talk to [Person]",
-  "what was the last thing discussed with [Name]", "should I reach out to
-  [Person]", "help me re-engage [Name]", "what do I owe [Person]", "any open
-  threads with [Company]", "what's my history with [Name]", or when the user
-  names a person and asks about follow-ups, last contact, or relationship
-  warmth. For BD, fundraising, and IR professionals managing large networks
-  who need a fast, honest read on where things stand. Do NOT use to find who
-  at the firm knows a target; use the network-referral-path-mapper skill. Do
-  NOT use for a background brief on a person; use the
-  professional-profile-brief skill. Do NOT use to prepare a full LP meeting;
-  use the lp-meeting-prep-brief skill.
+  a suggested next move. Reads a connected mailbox, adds meeting dates from
+  the calendar and logged activity from a CRM where connected, and works from
+  pasted or exported threads otherwise. For BD, fundraising, and IR
+  professionals managing large networks who need a fast, honest read before
+  re-engaging someone. Trigger on "where do I stand with [Name]", "catch me up
+  on my history with [Name]", "when did I last talk to [Person]", "should I
+  reach out to [Person]", "what do I owe [Person]", or when the user names a
+  person and asks about follow-ups, last contact, or relationship warmth. Do
+  NOT use to find who at the firm knows a target; use the
+  network-referral-path-mapper skill. Do NOT use for a background brief on a
+  person; use the professional-profile-brief skill. Do NOT use to prepare a
+  full LP meeting; use the lp-meeting-prep-brief skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Relationship Status Summarizer

@@ -2,24 +2,23 @@
 name: hundred-day-plan-drafter
 description: >-
   Convert diligence findings, the investment thesis, and the deal model into a
-  working 100-day plan for a newly acquired portfolio company — structured as
-  discovery-then-execute, with a KPI baseline and reporting cadence to install,
-  quick wins tied to specific model assumptions, leadership decisions with
-  decide-by dates, workstreams with named owners and week-by-week milestones,
-  and a board-ready one-pager. Flags every value-creation assumption in the
-  model that has no corresponding workstream. Also refreshes the plan against
-  actuals at day 30, 60, and 90. For private equity operating partners, deal
-  teams, portfolio operations groups, and newly installed portfolio company
-  CEOs and CFOs. Trigger on phrases like "draft the 100-day plan," "we just
-  closed," "post-close plan," "value creation plan," "first 100 days," "turn
-  the diligence into workstreams," "day 30 refresh," or when a user provides
+  working 100-day plan for a newly acquired portfolio company:
+  discovery-then-execute, with a KPI baseline and reporting cadence, quick
+  wins tied to specific model assumptions, leadership decisions with decide-by
+  dates, workstreams with named owners and week-by-week milestones, and a
+  board-ready one-pager. Flags every value-creation assumption in the model
+  that no workstream owns, and refreshes the plan against actuals at day 30,
+  60, and 90. For private equity operating partners, deal teams, portfolio
+  operations groups, and new portfolio company CEOs and CFOs. Trigger on
+  "draft the 100-day plan", "we just closed", "post-close plan", "value
+  creation plan", "first 100 days", "day 30 refresh", or when a user provides
   post-close deal materials and asks what happens next. Do NOT use for
-  pre-close deal evaluation — use the cim-first-pass or ic-memo-drafter skill.
-  Do NOT use for the quarterly board pack — that is ongoing reporting.
+  pre-close deal evaluation; use the cim-first-pass or ic-memo-drafter skill.
+  Do NOT use for monthly reporting packs; use the reporting-pack-digest skill.
 license: MIT
 metadata:
   author: latourai
-  version: '1.1'
+  version: '1.2'
 ---
 
 # Hundred Day Plan Drafter
@@ -159,4 +158,4 @@ Draft against these, drop the ones that do not apply to this company, and never 
 
 ## Works well with
 
-**ic-memo-drafter** produces the thesis and value-creation assumptions this plan traces against. Run **thesis-red-team** on the underwriting before drafting if the deal was competitive and the model is aggressive.
+Once the plan is running, **reporting-pack-digest** reads each monthly pack against the KPI baseline and value-creation assumptions set here. **ic-memo-drafter** produces the thesis and value-creation assumptions this plan traces against. Run **thesis-red-team** on the underwriting before drafting if the deal was competitive and the model is aggressive.

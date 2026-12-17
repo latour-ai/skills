@@ -16,7 +16,7 @@ description: >-
 license: MIT
 metadata:
   author: latourai
-  version: '1.1'
+  version: '1.2'
 ---
 
 # DDQ Red-Flag Scanner
@@ -47,7 +47,8 @@ DDQs are written by the manager's IR team and counsel, and they are very good at
 3. **Internal consistency pass.** Cross-check the DDQ against itself: headcount vs. team bios, AUM in one section vs. another, stated strategy vs. described risk limits, service providers named inconsistently, dates that don't line up.
 4. **Missing-disclosure checklist.** Verify the document substantively addresses, at minimum: regulatory exams/actions and material litigation; personal trading and code-of-ethics policy; valuation policy *including who values level-3/hard-to-value assets and who can override*; key-person provisions and succession; conflicts of interest and related-party arrangements; side letters / preferential terms (MFN); fund expenses charged to the fund vs. the manager; counterparty and prime broker arrangements; business continuity and cybersecurity; compliance staffing and whether the CCO is dedicated; auditor identity and any auditor changes; errors-and-omissions history and material NAV restatements. Each item is answered / partially answered / absent.
 5. **Cross-document consistency pass (if materials provided).** Compare DDQ claims against the deck, letters, and ADV: performance characterizations, AUM, team size and tenure, capacity statements, strategy descriptions. Quote both documents wherever they disagree.
-6. **Severity-rank everything** and write the findings report.
+6. **Prior-version diff (if provided).** List answers added, removed or reworded since the prior version; a disclosure that was removed is a finding.
+7. **Severity-rank everything** and write the findings report.
 
 ## Output format
 
@@ -77,6 +78,10 @@ Findings: [N] HIGH / [N] MEDIUM / [N] LOW
 ## Cross-document inconsistencies
 | Claim | DDQ says ([loc]) | Other doc says ([doc, loc]) |
 |---|---|---|
+
+## Changes from the prior version (if one was provided)
+| Section / question | Prior answer | Current answer | Why it matters |
+|---|---|---|---|
 
 ## Disclosure checklist
 | Standard disclosure | Status | Note |

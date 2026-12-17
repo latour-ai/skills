@@ -2,33 +2,23 @@
 name: coinvest-triage-memo
 description: >-
   Produce the rapid evaluation memo when a GP offers a co-investment on a
-  short fuse: a plain-English deal summary from the GP's materials, the
-  adverse-selection analysis of why the GP is syndicating this particular
-  deal, fit against the program's co-invest criteria, concentration
-  impact on the existing co-invest book, an expedited red-flag scan of
-  the company and terms, and a participate/pass recommendation with the
-  key questions for the GP call — every claim labeled verified,
-  GP-asserted, or inferred, because a two-week process cannot verify much
-  and should be honest about it. The program's criteria and the location
-  of the co-invest book (SharePoint / OneDrive, Google Drive, Box, Dropbox,
-  a local folder, or a portfolio-system export) are set once in a short
-  first-run setup, so the fit and concentration tests run on every offer
-  without being re-entered. For allocators, fund-of-funds, OCIOs,
-  endowments, foundations, and family offices running co-invest
-  programs. Trigger on phrases like "co-invest triage," "GP just offered
-  us a co-investment," "two weeks to decide on this deal," "should we
-  take this co-invest," "triage this allocation," "set up
-  coinvest-triage-memo," "change my coinvest-triage-memo settings," or when
-  a user uploads
-  GP co-investment materials with a decision deadline. Do NOT use for
-  screening a CIM as a direct buyer — use the cim-first-pass skill. Do
-  NOT use for diligence on the GP's fund itself — use the
-  hedge-fund-diligence skill. This is triage under time pressure, not
-  full diligence, and it is not investment advice.
+  short fuse: a plain-English deal summary, the adverse-selection analysis of
+  why the GP is syndicating this deal, fit against the program's co-invest
+  criteria, concentration impact on the existing book, an expedited red-flag
+  scan, and a participate/pass recommendation with questions for the GP call.
+  Every claim is labeled verified, GP-asserted, or inferred. The program's
+  criteria and book location are saved in a one-time setup. For allocators,
+  fund-of-funds, OCIOs, endowments, foundations, and family offices running
+  co-invest programs. Trigger on "co-invest triage", "GP just offered us a
+  co-investment", "should we take this co-invest", "two weeks to decide on
+  this deal", a request to set up or change the skill's settings, or when a
+  user uploads GP co-investment materials with a deadline. Do NOT use to
+  screen a CIM as a direct buyer; use the cim-first-pass skill. Triage, not
+  full diligence or investment advice.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Coinvest Triage Memo
@@ -48,7 +38,7 @@ The third problem is epistemic laundering. A two-week memo is built almost entir
 **Required:**
 - The GP's co-investment materials — deck, deal summary, model output, whatever was provided; attached, pasted, or pulled from connected file storage if the user names where they live
 - The GP, the company, and the decision deadline
-- **The program's co-invest criteria** — check size range, relationship requirements, sector and deal-type exclusions, concentration limits. Fit is the fastest kill test and it cannot run without them. Read from the settings, or given with the request.
+- **The program's co-invest criteria** — check size range, relationship requirements, sector and deal-type exclusions, concentration limits. Fit is the fastest kill test; without criteria the fit section becomes a list of questions to resolve. Read from the settings, or given with the request.
 
 **Optional but high-value:**
 - **The current co-invest book** — positions, sectors, vintages, GP exposure — read from the location saved in setup, or attached. Without it the concentration section is skipped, and concentration is a common silent killer
@@ -176,4 +166,4 @@ None of these is disqualifying alone. The pattern across them is the finding.
 
 ## Works well with
 
-Use **cim-first-pass** instead when you are screening the deal as a direct buyer rather than triaging a GP's allocation — the frame and the criteria differ. Chain with **hedge-fund-diligence** when the co-invest offer is the first contact with an unfamiliar GP, since the sponsor question precedes the deal question, and run **ic-question-anticipator** on the finished memo before it goes to committee.
+Use **cim-first-pass** instead when you are screening the deal as a direct buyer rather than triaging a GP's allocation — the frame and the criteria differ. Chain with **principal-background-brief** when the co-invest offer is the first contact with an unfamiliar GP, since the sponsor question precedes the deal question, and run **ic-question-anticipator** on the finished memo before it goes to committee.

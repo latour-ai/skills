@@ -6,23 +6,19 @@ description: >-
   risk-first, not general news aggregation: negative news, performance moves,
   personnel changes, fundraising shifts and credible chatter from the last 7
   days, each tagged by relevance, source quality and confidence. The
-  watchlist, the recipient and sign-off, and the delivery (text to paste, or
-  a draft in Outlook or Gmail that is never sent) are chosen once in a short
-  first-run setup. For allocators, fund-of-funds analysts, OCIOs, family
-  offices, and investment teams overseeing external managers. Trigger on
-  "any news on my funds?", "did anything happen with [fund]?", "run the fund
-  alerts", "run the alerts", "weekly manager monitoring", "check my
-  watchlist", "anything diligence-relevant this week", "set up
-  fund-news-alert", "change my fund-news-alert settings", or when the user
-  names a fund and asks what's new. Do NOT use for a first-pass diligence
-  note on a manager; use the hedge-fund-diligence skill. Do NOT use for a
-  background review of a fund's principals; use the
-  principal-background-brief skill. Do NOT use to synthesize managers'
-  quarterly letters; use the quarterly-letter-synthesizer skill.
+  watchlist, recipient and delivery (text, or an email draft that is never
+  sent) are saved in a one-time setup. For allocators, fund-of-funds analysts,
+  OCIOs, and family offices. Trigger on "any news on my funds?", "did anything
+  happen with [fund]?", "run the fund alerts", a request to set up or change
+  the skill's settings, or when the user names a fund and asks what's new. Do
+  NOT use for a first-pass diligence note on a manager; use the
+  hedge-fund-diligence skill. Do NOT use for a background review of
+  principals; use the principal-background-brief skill. Do NOT use to
+  synthesize quarterly letters; use the quarterly-letter-synthesizer skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Fund News Alert
@@ -220,7 +216,7 @@ Write like an allocator briefing a colleague: concise, risk-first, sober, factua
 
 ## Edge cases
 
-- **Quiet fund:** omit it entirely rather than writing a "no news" line.
+- **Quiet fund:** leave it out of the alert sections. End the executive summary with one line naming the funds scanned with nothing found; for a single-fund request, say that directly.
 - **Everything low relevance:** say in the executive summary that the week appears quiet based on the public sources reviewed, with only low-level chatter found.
 - **User wants more depth:** provide an appendix listing every included alert with a one-line rationale for its relevance rating.
 - **No web search available:** say so and stop. Recent news can't be reported from memory, so don't produce a digest without a live search.

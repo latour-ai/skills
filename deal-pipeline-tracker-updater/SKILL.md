@@ -1,41 +1,29 @@
 ---
 name: deal-pipeline-tracker-updater
 description: >-
-  Keep the deal pipeline tracker current from the communication exhaust
-  instead of from someone remembering to update it — on a schedule, read
-  the shared deal inbox and deal-team chat (or an exported batch of emails
-  and messages), work out which messages concern which live opportunity,
-  and propose the updates: stage changes, new intermediary contacts, moved
-  bid dates and process deadlines, diligence items requested, and pass
-  decisions, each cited to its source message, with a separate list of the
-  changes it was not confident enough to apply and the pre-meeting delta of
-  what moved, what has gone quiet, and what has no next step. Works with a
-  shared mailbox in Microsoft 365 / Outlook or Google Workspace / Gmail, team
-  chat in Slack or Teams, and a tracker kept in a spreadsheet (Excel, Google
-  Sheets) or a CRM (DealCloud, Affinity, Salesforce, HubSpot, Dynamics 365),
-  chosen once in a short first-run setup along with the firm's stage
-  definitions. For operations leads and deal teams at private equity and private credit
-  firms whose pipeline meeting runs on a shared tracker. Trigger on phrases
-  like "update the pipeline tracker," "what moved this week," "sync the
-  tracker from the inbox," "pipeline delta before Tuesday," "which deals
-  went quiet," "pull the bid dates out of the deal inbox," "reconcile the
-  tracker against email," "set up deal-pipeline-tracker-updater," "change my
-  deal-pipeline-tracker-updater settings," or when a user provides exported deal emails
-  alongside a pipeline spreadsheet. Do NOT use for the LP fundraising
-  pipeline. Do NOT use for screening brand-new inbound teasers or CIMs —
-  use the cim-first-pass skill. Do NOT use for a personal inbox's action
-  items — use the inbox-triage skill. Do NOT use for sourcing sweeps for
-  add-on targets. The tracker is the system of record; this skill proposes
-  cited changes and writes them after the user confirms, unless setup chose automatic writes for confident changes.
+  Keep the deal pipeline tracker current from email and chat instead of from
+  memory: read the shared deal inbox and deal-team chat (or an exported
+  batch), work out which messages concern which live opportunity, and propose
+  updates with each one cited to its source message: stage changes, new
+  contacts, moved bid dates, diligence requests, and pass decisions. Also
+  gives the pre-meeting delta of what moved and what went quiet. The mailbox,
+  chat, tracker (spreadsheet or CRM) and stage definitions are saved in a
+  one-time setup; changes are written after the user confirms. For operations
+  leads and deal teams at private equity and private credit firms. Trigger on
+  "update the pipeline tracker", "what moved this week", "sync the tracker
+  from the inbox", a request to set up or change the skill's settings, or
+  exported deal emails provided with a pipeline spreadsheet. Do NOT use to
+  screen new inbound teasers or CIMs; use the cim-first-pass skill. Do NOT use
+  for a personal inbox; use the inbox-triage skill.
 license: MIT
 metadata:
   author: latourai
-  version: '2.0'
+  version: '2.1'
 ---
 
 # Deal Pipeline Tracker Updater
 
-Every deal team has a pipeline tracker and every pipeline tracker is a week stale, because the people who know what moved are the ones with the least time to type it in. The information is not missing — it is sitting in the deal inbox and the team chat, in the banker's note that the bid date slipped, the associate's message that management meetings are set, the partner's one-line "let's pass." This reads that traffic on a schedule, matches each message to the opportunity it concerns, and brings the tracker up to date: stage changes, contacts, dates, diligence asks, and passes, each cited to the message that supports it and written once the user approves the change log, with a separate list of what it was not sure enough to propose. The pipeline meeting then starts from the record rather than from reconstructing it.
+Every deal team has a pipeline tracker and every pipeline tracker is a week stale, because the people who know what moved are the ones with the least time to type it in. The information is not missing — it is sitting in the deal inbox and the team chat, in the banker's note that the bid date slipped, the associate's message that management meetings are set, the partner's one-line "let's pass." This reads that traffic each time it is run (or on a schedule, where the assistant supports scheduled tasks), matches each message to the opportunity it concerns, and brings the tracker up to date: stage changes, contacts, dates, diligence asks, and passes, each cited to the message that supports it and written once the user approves the change log, with a separate list of what it was not sure enough to propose. The pipeline meeting then starts from the record rather than from reconstructing it.
 
 ## Why this skill exists
 
@@ -170,4 +158,4 @@ Deal correspondence rarely announces a stage change; it implies one, and the imp
 
 ## Works well with
 
-**cim-first-pass** sits at the front of the funnel — it screens what enters the pipeline, and this keeps the record current once it is there; a first-pass recommendation to pursue is the entry event this skill expects to find.
+**cim-first-pass** sits at the front of the funnel — it screens what enters the pipeline, and this keeps the record current once it is there; a first-pass verdict of "worth more work" is the entry event this skill expects to find.

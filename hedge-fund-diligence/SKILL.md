@@ -5,24 +5,20 @@ description: >-
   what is unknown, and what to ask next, organized around alignment, edge,
   repeatability, drawdowns and team stability. Works from whatever the user
   has (pitch deck, DDQ, tear sheet, investor letter, meeting notes) or from
-  public sources alone when given only a manager or fund name. For
-  allocators, fund-of-funds analysts, OCIOs, and family offices deciding
-  whether to take a meeting and what to request. Trigger on "first pass on
-  [manager/fund]", "should I take this meeting", "review this hedge fund
-  deck", "diligence note", "what should I ask this manager", "look into
-  [fund name]", "prep me for a call with [manager]", or when the user pastes
-  or uploads hedge fund marketing materials. Do NOT use for a red-flag scan
-  of a completed DDQ; use the ddq-red-flag-scanner skill. Do NOT use for a
-  background review of the principals; use the principal-background-brief
-  skill. Do NOT use for ongoing news monitoring of managers already held;
-  use the fund-news-alert skill. Do NOT use for a review of the manager's AI
-  use; use the manager-ai-practices-diligence skill. This is not full
-  investment diligence, operational due diligence, or an investment
-  recommendation.
+  public sources alone when given only a name. For allocators, fund-of-funds
+  analysts, OCIOs, and family offices deciding whether to take a meeting and
+  what to request. Trigger on "first pass on [manager/fund]", "should I take
+  this meeting", "review this hedge fund deck", "what should I ask this
+  manager", or when the user shares hedge fund marketing materials. Do NOT use
+  for a red-flag scan of a completed DDQ; use the ddq-red-flag-scanner skill.
+  Do NOT use for a background review of the principals; use the
+  principal-background-brief skill. Do NOT use for news monitoring of managers
+  already held; use the fund-news-alert skill. Do NOT use to review the
+  manager's AI use; use the manager-ai-practices-diligence skill.
 license: MIT
 metadata:
   author: latourai
-  version: '1.1'
+  version: '1.2'
 ---
 
 # Hedge Fund Diligence — First Pass
